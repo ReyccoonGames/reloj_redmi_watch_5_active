@@ -1,0 +1,375 @@
+===== A) campos protobuf (170) =====
+  0x032a29  z.MDz
+  0x125966  aF.xkh
+  0x138f39  h.hY
+  0x19e6a7  h.F6h
+  0x1c1978  hci.c
+  0x209e60  lchz.watch.n65agl
+  0x240c18  svc.pin
+  0x25a7af  l.FG
+  0x263ccc  rsa.E
+  0x263cd4  rsa.N
+  0x27a91f  x.I6K
+  0x2c5bcc  info.token
+  0x2c664c  com.apple.mobilephone
+  0x2c6664  com.tencent.xin
+  0x2c6674  com.tencent.mqq
+  0x2c6684  com.alipay.iphoneclient
+  0x2c66a0  com.apple.MobileSMS
+  0x2c66b4  com.apple.mobilemail
+  0x2c66cc  com.sina.weibo
+  0x2c66dc  com.taobao.taobao4iphone
+  0x2c66f8  com.ss.iphone.ugc.Aweme
+  0x2c6710  com.laiwang.DingTalk
+  0x2c6728  com.xiaomi.mihome
+  0x2c673c  com.xingin.discover
+  0x2c6750  com.xunmeng.pinduoduo
+  0x2c6768  com.jiangjia.gif
+  0x2c677c  com.tencent.QQMusic
+  0x2c6790  com.xiaojukeji.didi
+  0x2c67a4  com.baidu.map
+  0x2c67b4  com.autonavi.amap
+  0x2c67c8  com.netease.cloudmusic
+  0x2c67e0  com.tencent.qqmail
+  0x2c67f4  com.tencent.info
+  0x2c6808  com.ss.iphone.article.News
+  0x2c6824  com.tencent.ww
+  0x2c6834  com.meituan.imeituan
+  0x2c684c  tv.danmaku.bilianime
+  0x2c6864  com.meituan.itakeaway
+  0x2c687c  me.ele.ios.eleme
+  0x2c68a4  com.taobao.tmall
+  0x2c68cc  com.wemomo.momoappdemo1
+  0x2c68e4  com.yaymedialabs.putong
+  0x2c6a04  net.whatsapp.WhatsApp
+  0x2c6a1c  com.viber
+  0x2c6a28  com.toyopagroup.picaboo
+  0x2c6a40  com.skype.skype
+  0x2c6a50  ph.telegra.Telegraph
+  0x2c6a68  com.facebook.Messenger
+  0x2c6a80  com.hammerandchisel.discord
+  0x2c6a9c  com.iwilab.KakaoTalk
+  0x2c6ab4  com.vk.vkclient
+  0x2c6ac4  jp.naver.line
+  0x2c6ad4  com.atebits.Tweetie2
+  0x2c6aec  com.google.Gmail
+  0x2c6b00  com.microsoft.Office.Outlook
+  0x2c6b20  com.facebook.Facebook
+  0x2c6b38  com.nhncorp.NaverSearch
+  0x2c6b50  com.hangout
+  0x2c6b5c  ru.mamba.mambaclient
+  0x2c6b74  com.burbn.instagram
+  0x2c6b88  com.google.ios.youtube
+  0x2e3c8c  com.eg.android.AlipayGphone
+  0x2e40e7  ycom.google.android.calendar
+  0x2e4104  com.discord
+  0x2e4110  com.facebook.orca
+  0x2e4122  com.facebook.katana
+  0x2e4136  com.google.android.gm
+  0x2e414c  com.icq.mobile.client
+  0x2e4162  com.instagram.android
+  0x2e4178  com.kakao.talk
+  0x2e4187  com.smile.gifmaker
+  0x2e419a  jp.naver.line.android
+  0x2e41b0  com.xingin.xhs
+  0x2e41bf  com.microsoft.office.outlook
+  0x2e41dc  com.sankuai.meituan
+  0x2e4207  ru.ok.android
+  0x2e4232  com.tencent.qqmusic
+  0x2e4246  com.google.android.apps.messaging
+  0x2e4268  com.oneplus.mms
+  0x2e4278  com.samsung.android.messaging
+  0x2e4296  com.android.mms
+  0x2e42a6  com.skype.raider
+  0x2e42b7  com.skype.rover
+  0x2e42c7  com.skype.insiders
+  0x2e42da  com.snapchat.android
+  0x2e42ef  org.telegram.messenger
+  0x2e4306  com.zhiliaoapp.musically
+  0x2e431f  com.ss.android.ugc.aweme
+  0x2e4338  com.ss.android.ugc.trill
+  0x2e4351  com.twitter.android
+  0x2e4365  com.viber.voip
+  0x2e4374  com.vkontakte.android
+  0x2e438a  com.whatsapp.w4b
+  0x2e439b  com.whatsapp
+  0x2e43a8  com.google.android.youtube
+  0x2e43c3  tv.danmaku.bili
+  0x2e43d3  com.sdu.didi.psnger
+  0x2e43e7  me.ele
+  0x2e43ee  com.ss.android.lark
+  0x2e4402  com.autonavi.minimap
+  0x2e4417  com.jingdong.app.mall
+  0x2e442d  com.linkedin.android
+  0x2e4442  com.taou.maimai
+  0x2e4452  com.android.calendar
+  0x2e447d  com.taobao.taobao
+  0x2e448f  com.ss.android.lark.kami
+  0x2e44a8  com.zing.zalo
+  0x2ecdae  com.alibaba.android.rimet
+  0x2f4db2  oh.h
+  0x30270c  com.ss.iphone.ugc.aweme.lite
+  0x302741  com.ss.iphone.ugc.Live
+  0x302784  vn.com.vng.zingalo
+  0x3027c4  com.apple.mobilecal
+  0x30283f  com.bytedance.ee.lark
+  0x302878  com.icq.icqfree
+  0x3028e9  com.linkedin.Zephyr
+  0x3028fd  com.linkedin.LinkedIn
+  0x302913  com.taou.NeiTui
+  0x30294e  ru.odnoklassniki.iphone
+  0x3029b0  com.skype.tomskype
+  0x3029f4  tv.twitch
+  0x302a53  net.whatsapp.WhatsAppSMB
+  0x302a6c  com.xiaomi.lark
+  0x303f49  q.qcp
+  0x304248  com.android.server.telecom
+  0x304263  com.android.contacts
+  0x304278  com.android.incallui
+  0x30428d  com.huawei.contacts
+  0x3042a1  com.sonymobile.android.dialer
+  0x3042bf  com.samsung.android.dialer
+  0x3042da  com.android.phone
+  0x3042ec  com.google.android.dialer
+  0x304306  com.android.dialer
+  0x304319  com.samsung.android.contacts
+  0x304336  com.samsung.android.incallui
+  0x30c7e6  com.tencent.mobileqq
+  0x32f540  dd.MM
+  0x3696ca  r.Tov
+  0x3aaa9c  d.MM
+  0x40e632  fdb.c
+  0x41393c  svc.pm
+  0x41445a  mw.sys
+  0x41447f  drv.pwm
+  0x4144bd  drv.spi
+  0x4145a0  drv.adc
+  0x414644  drv.rtc
+  0x4146c8  drv.wdt
+  0x4147cd  drv.audprc
+  0x4148b8  drv.audcodec
+  0x42372b  hh.mm
+  0x4283be  qrcodegen.c
+  0x42bf07  app.c
+  0x42bf0d  gapm.c
+  0x42bf7e  ahi.c
+  0x42bf84  h4tl.c
+  0x42c46f  gapc.c
+  0x42c4aa  gattc.c
+  0x42c4b2  l2cc.c
+  0x42cf63  smpc.c
+  0x42cf6a  atts.c
+  0x498400  com.weipin1.mm
+  0x49840f  com.weipin2.mm
+  0x49841e  com.tencent.mm
+  0x49845b  com.sina.weibo.quickapp
+  0x4c17a3  m.hBi
+  0x5097a4  drv.usart
+  0x5097cc  drv.lcdp
+  0x509ac4  drv.lcd
+  0x527f30  drv.hwtimer
+  0x527f51  drv.i2c
+
+===== B) sistema de archivos (80) =====
+  0x002734  dfs_statfs failed.
+  0x0f625c  mkfs failed, result=%d
+  0x0f6274  Usage: mkfs [-t type] device
+  0x0f62e8  mountfs failed, result=%d
+  0x0f6304  Usage: mountfs [-t type] device dir
+  0x0fdbb8  dfs_device_fs_getdents
+  0x0fdce0  dfs_device_fs_open
+  0x0fdf34  mount /dev sucess
+  0x0fdf48  mount /dev fail
+  0x0fdffc  The file system (%s) mkfs function was not implement
+  0x0fe17c  ramfs != RT_NULL
+  0x0fe190  dfs_ramfs_getdents
+  0x0fe384  dfs_ramfs_open
+  0x0fe3d8  dfs_ramfs_read
+  0x0fe434  dfs_ramfs_rename
+  0x0fe508  dfs_ramfs_unlink
+  0x106ecc  eg1: elm_trans_test 1 /test.bin (get test.bin file size)
+  0x106f10  elm_trans_test FAIL
+  0x10affb   The FAL MTD NOR device (%s) created successfully
+  0x10b03c  Error: no memory for create FAL MTD NOR device
+  0x177c24  There is no space to mount this file system (%s).
+  0x183554  dfs_filesystem_lookup
+  0x185a1c  dfs_normalize_path
+  0x189474  dfs_lock
+  0x1a101c  can't find mounted filesystem on this path:%s
+  0x1f1348  ramfs_filename
+  0x25b1d0  ramfs_mount: create %s in ramfs failed!
+  0x25b1fe  1`p_app_ramfs_cache
+  0x25b21f   p_ramfs
+  0x3051ee  __cmd_elm_trans_test
+  0x305203  elm_trans_test 0 / 1 / 2 para...
+  0x305a39  mkfs
+  0x306017  __cmd_mkfs
+  0x30603f  __cmd_mountfs
+  0x30604d  mount device to file system
+  0x306638  __cmd_ramfs_list
+  0x306649  ramfs_list
+  0x310ca1  You've earned the maximum amount of points today. Take a break!
+  0x3b03dd   fraca. Para garantir que ele continue funcionando, o volume m
+  0x3bd31a  inerea unor beneficii de s
+  0x41ae53  dfs_file_unlink:%s
+  0x41d7ef  eg1: elm_trans_test 0 (check if support new trans api)
+  0x41d827  eg1: elm_trans_test 3 /test.bin 0x20000 0x12345678(trans test.bin file in)
+  0x41d873  eg1: elm_trans_test 2 /test.bin 0x20000 (trans test.bin file out)
+  0x41d93a  elm_check_size OK
+  0x41d94d  elm_trans_in OK
+  0x41d95e  elm_trans_info OK
+  0x41d988  elm_trans_out OK
+  0x41d99a  elm_check_size FAIL
+  0x41d9af  elm_trans_in FAIL
+  0x41d9dc  elm_trans_info FAIL
+  0x41da0a  elm_trans_out FAIL
+  0x41da1e  elm_trans_out START
+  0x41da33  elm_trans_test NEW
+  0x41da99  dfs_statfs error
+  0x41db2f  elm_trans_crc 0x%08x
+  0x41db60  elm_trans_len 0x%08x
+  0x41db76  elm_trans_in_waitrx
+  0x41dba5  elm_trans_out_waitrx
+  0x424722  ramfs_mount_init
+  0x425760  %s: %s dfs_file_open failed!
+  0x427a55  dfs_device_fs_read
+  0x427a68  dfs_device_fs_close
+  0x427a7c  dfs_device_fs_write
+  0x427a90  dfs_device_fs_ioctl
+  0x427aaa  ramfs != NULL
+  0x427ac7  dfs_ramfs_write
+  0x427ad7  dfs_ramfs_ioctl
+  0x427ae7  dfs_ramfs_statfs
+  0x508e9f  /ramfs/dump_aecm_input1.pcm
+  0x508ebb  /ramfs/dump_downlink_agc.pcm
+  0x508ed8  /ramfs/dump_audprc.pcm
+  0x508eef  /ramfs/dump_downlink.pcm
+  0x508f08  /ramfs/dump_dc_out.pcm
+  0x508f1f  /ramfs/dump_agc_out.pcm
+  0x508f37  /ramfs/dump_aecm_out.pcm
+  0x508f50  /ramfs/dump_rampin_out.pcm
+  0x508f6b  /ramfs/dump_ans_out.pcm
+  0x508f83  /ramfs/dump_rampout_out.pcm
+  0x5091d0  /ramfs/dump_aecm_input2.wav
+
+===== C) particiones/storage (138) =====
+  0x044128  KVDB
+  0x044130  TSDB
+  0x044165  =;`FlashDB V%s is initialize success.
+  0x046c1a  <`le p256 nvds get %d
+  0x046c34  app nvds read fail
+  0x046ddc  app nvds write failed
+  0x04de88  Storage (3/12)
+  0x0800fe  9`app_kvdb_log: %d
+  0x0808a3   app_flashdb
+  0x0d5c90  updata nvds app addr
+  0x0d5ca8  BLE_NVDS_AYSNC_FLUSH_TAG_CNF
+  0x0d5cc8  BLE_NVDS_ASYNC_WRITE_TAG_CNF
+  0x0d5ce8  BLE_NVDS_ASYNC_READ_TAG_CNF: %d
+  0x0d5d0c  BLE_NVDS_ASYNC_READ_CNF
+  0x0d5eb0  nvds init failed !!!
+  0x0f0618  check_and_update_part_cache
+  0x13eb8c  dfu_clear_storage_data mode %d, id %d, flag %d
+  0x1677d4  read_len < SIFLI_NVDS_KEY_LEN_BT_CM
+  0x1677fc  read_len < SIFLI_NVDS_KEY_LEN_CM
+  0x167824  read_len < SIFLI_NVDS_KEY_LEN_APP
+  0x17c678  sifli_nvds_read_tag_value: val:%p tag:%d
+  0x180cbc  KVDB size is %u bytes.
+  0x18c99b   Partition write error! Flash device(%s) write error!
+  0x18c9e0  Partition write error! Partition address out of bound.
+  0x18cae3   Partition erase error! Flash device(%s) erase error!
+  0x18cb28  Partition erase error! Partition address out of bound.
+  0x18cc2f   Partition read error! Flash device(%s) read error!
+  0x18cc70  Partition read error! Partition address out of bound.
+  0x194dfe  9`flashdb_read: %s len %d %d time %d (ms)
+  0x194e30  _flashdb_read
+  0x197b0c  %s: kvdb_msg don't exist, discard this message!!!
+  0x1a39dc  *kvdb
+  0x1deca2  9`kvdb_assert: %d
+  0x1decd2  9`kvdb_log: %d
+  0x1ded2c  kvdb_gc_collect
+  0x1ded7c  kvdb_operable
+  0x1dee84  kvdb_reset
+  0x207e43   message_flashdb_deinit
+  0x208028  message_flashdb_init
+  0x21027e  =`p_after_sales_storage_detection_page->bg_page
+  0x2102c8  p_after_sales_storage_detection_page
+  0x237b20  nvds_read
+  0x237b60  nvds_write
+  0x23c708  uuid efuse:
+  0x25b3a0  ***************read_adc_cfg_otp************
+  0x25c8b8  read_uid_form_efuse data[%d] 0x%x
+  0x2748c7   *tsdb
+  0x2748d8  tsdb
+  0x2748e4  tsdb[%s] init failed:%d
+  0x274940  service_flashdb_init
+  0x2749c4  service_flashdb_kvdb_init
+  0x274a2c  service_flashdb_tsdb_clear
+  0x274b22  9`flashdb_write: %s len %d time %d (ms)
+  0x274b4c  %s write[%s] fail:%d!!! reset kvdb
+  0x274d48  service_tsdb_data_delete
+  0x27bbf8  app nvds readlen err
+  0x27cac6  <`nvds_cache
+  0x27cad8  nvds(%d) flush failed
+  0x2aaf84  ***************write_adc_cfg_otp************
+  0x2ab3dc  write_uid_to_efuse data[%d] 0x%x
+  0x304874  __cmd_kvdb_debug
+  0x304885  kvdb_flash_log
+  0x304894  __cmd_kvdb_assert
+  0x3048a6  kvdb_flash_assert
+  0x304bec  __cmd_nvds
+  0x304bf7  Sifli NVDS command
+  0x30524a  __cmd_otp_factory_read
+  0x305261  otp_factory_read show all factory para
+  0x30562b  __cmd_flashdb_log
+  0x30563d  flashdb_log: open or close flashdb_log log
+  0x305668  __cmd_kvdb_reset
+  0x305679  kvdb_reset: reset message | app
+  0x305699  __cmd_kvdb_test
+  0x3056a9  kvdb_test
+  0x3056b3  __cmd_kvdb_read
+  0x3056c3  kvdb_read
+  0x3056cd  __cmd_kvdb_operable
+  0x3058d5  __cmd_write_adc_cfg_otp
+  0x3058ff  __cmd_read_adc_cfg_otp
+  0x306723  __cmd_write_efuse_uid
+  0x306739  write_efuse_uid: write efuse uid
+  0x30675a  __cmd_read_efuse_uid
+  0x30676f  read_efuse_uid: read efuse uid
+  0x30678e  __cmd_write_otp_scode
+  0x3067a4  write_otp_scode: write otp scode
+  0x314f9e  Not enough storage
+  0x360929  vrsto, otprilike na 
+  0x40e5a1  Error: Partition (%s) not found.
+  0x40e5e2  You can get the latest version on https://github.com/armink/FlashDB .
+  0x40e628  [FlashDB]
+  0x40e908  [FlashDB][kv]
+  0x40e916  fdb_kvdb.c
+  0x40e94f  fdb_kvdb_control
+  0x40e97f  fdb_kvdb_init
+  0x40e9bb  TSDB (%s) oldest sectors is 0x%08X, current using sector is 0x%08X.
+  0x40eab8  [FlashDB][tsl]
+  0x40eac7  fdb_tsdb.c
+  0x40eadd  fdb_tsdb_control
+  0x40eaee  fdb_tsdb_init
+  0x40eafc  [FlashDB][utils]
+  0x40ecac  ==================== FAL partition table ====================
+  0x40ed28  fal_partition_read: addr 0x%x, size %d, len %d
+  0x40ed57  fal_partition_erase: addr 0x%x, size %d, len %d
+  0x40ed87  fal_partition_write: addr 0x%x, size %d, len %d
+  0x40edb7  fal_partition_read
+  0x40edca  fal_partition_erase
+  0x40edde  fal_partition_write
+  0x40ee3f  No flash device or partition was probed. Please run 'fal probe'.
+  0x40f05e  No flash device or partition was probed.
+  0x40f391  Error: the partition name (%s) is not found.
+  0x40fdaf  BLE_NVDS_ASYNC_WRITE_CNF
+  0x410135  BLE_NVDS_ASYNC_READ_CNF 0x%x
+  0x41366f  read_len < SIFLI_NVDS_KEY_LEN_STACK
+  0x413700  nvds
+  0x413705  sifli_nvds_read_int
+  0x414688  read otp error
+  0x414f0c  after_sales_logic_storage_detection.c
+  0x41dc4d  p_otp malloc err: 100
+  0x425654  FLASHDB
+  0x42565c  service_tsdb_data_read_cb

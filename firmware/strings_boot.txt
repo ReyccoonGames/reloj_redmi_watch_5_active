@@ -1,0 +1,2257 @@
+0x000087b   pGR
+0x00008e9  `pGh
+0x00008fb   pGpGpGpGpG
+0x0000a21  `mHO
+0x0000aa4  pGMHO
+0x0000ab5  `pGFI
+0x0000acf  `>IO
+0x0000ad7  `@HO
+0x0000ae7  `;HO
+0x0000bfa  (FAFGF"F
+0x0000c06  SFZF
+0x0000c20  OF"F
+0x0000c3a  HF1F*FCF
+0x0000c9c  pF1F:FcF
+0x0000d21  $S\cC
+0x0000e18  @F!F
+0x0000e69  FPFYF
+0x0000eae  2F+F
+0x0000f08  QA2F+F
+0x0001115  D@Bd
+0x0001129  CRBc
+0x0001208  B@K@
+0x00012e9   pGD
+0x000131b  @pG *
+0x0001329  !pG!
+0x000133b  FpG *
+0x00014cd  FPFYFBF
+0x00014e0   F9F
+0x00014ef  v,C7C
+0x00015ac  [L%x
+0x00015c4  cy yO
+0x00015ff  y'zO
+0x000160c  `z'z
+0x00016b0  Mpfx
+0x00016ef  re{/
+0x000175f   ^!0"
+0x000176f  "(j,
+0x0001839   1F*F#F
+0x000189e  'H'I
+0x0001900  L!CF
+0x000190c  0FQF
+0x0001980  3HH!H0
+0x00019ae  ( l!0"
+0x00019d5  #!F*F
+0x00019e1   !F*F
+0x0001bb7  G8 O
+0x0001bc3  G7 @
+0x0001bcf  G9 }!
+0x0001bd9  G: ~!
+0x0001c25  $ Fp
+0x0001c42  8oqs
+0x0001d97   #!0"
+0x0001da1   $!0"
+0x0001da9  G! @
+0x0001db5  G  O
+0x0001e2b  G+ o!
+0x0001e35  G* n!
+0x0001e3f  G& j!
+0x0001e49  G' k!
+0x0001e5d  G) m!
+0x0001e67  G3 w!
+0x0001e71  G2 v!
+0x0001e7b  G0 t!
+0x0001e85  G1 u!
+0x0001ebb  G6 O
+0x0001ec7  G5 @
+0x0001ed3  G, p!
+0x0001f14  " f!
+0x0001f2e  / s!
+0x0001f37  G4 x!
+0x0001ff2  ~B'I
+0x0002057  IhFO
+0x0002117   Crash triggered
+0x000212c  DBG_Trigger_IRQHandler
+0x00021df  ! F)F2F
+0x00021fc  .F1h
+0x00022a2   4.m
+0x00022bc  FYt5
+0x00023cd  DcD<D
+0x0002488  00"D
+0x0002648  2P!D
+0x000268a  rDsD"@#@
+0x0002856  .h-j
+0x00028ce  0F9F
+0x00028d9  !;FBB
+0x0002999  !@Dc
+0x0002a81  Dha.
+0x0002a91  @(`!~
+0x0002af6  HCTI
+0x0002b02  @0)h
+0x0002b07  C(`_
+0x0002b97   ,Jo
+0x0002d74  )0(Da
+0x0002d9c   h`D
+0x0002e06  1FHF
+0x0002e0e  0F9FBFKF
+0x0002e1d  !:F3F
+0x0002e2e  )FHF
+0x0002e39  !BFKF
+0x0002e42  0F)FBF
+0x0002e4c  @F1F
+0x0002eee  (FAF
+0x0002f18   h1F*FCF
+0x0002f50   F1F
+0x0002f58   F)FBF
+0x0003068  0F9F*F
+0x00030dd  }t k~
+0x0003102  t *~
+0x0003139  DL`l
+0x0003149  ;2@o
+0x00031fd  hDL#
+0x0003234  :`9h
+0x000327d  iXFIF
+0x000328c  8`8h@
+0x00032a8  |@0b!
+0x00032ae  |@pb
+0x0003440    pG
+0x000367e  +F4FD
+0x0003716  1F4"
+0x0003722  )F4"
+0x00037b7   ``(
+0x00038b8  9F2F
+0x00038d5  uXBQB
+0x000396e  /FNF
+0x0003e27   drv_eDma
+0x0003e37   EXT_DMA_Init
+0x0003e95  0h`h
+0x0003f83  jIN"
+0x0003f96  "CDh
+0x0003f9b  i5@+CXM
+0x0003fba  *C<CD`
+0x0003fc1  aIhAc
+0x0003fee  DND`5@E
+0x0004053  ND`5@+C
+0x00040a3  C2CD
+0x00040cd  VC`F
+0x00040d5  N5@E
+0x0004179  yJy,@Mx
+0x0004192  DADz"
+0x00041da  ,u F
+0x00041eb  h\hB
+0x0004227  h@jo
+0x000427a  ^q@1
+0x00042c2   F)F
+0x00042fe    pGpG
+0x0004314   hAlI
+0x000436c  PbL#H
+0x0004446   h%u
+0x00044aa  DNth
+0x00046d3  `N`Ak+
+0x0004700  ( N`
+0x00047c0  *LtD
+0x00047cc  )LtD
+0x00048b3  h(B!
+0x00048d8     d
+0x0004970  %d h
+0x0004995  %(Fp
+0x00049c7    d h
+0x00049da   hbk
+0x0004a3d  ',F0h
+0x0004a77  "ChDh
+0x0004a8f  B#F(
+0x0004aec  PCJhKh
+0x0004bcd  ` Fp
+0x0004d04   F)F&t
+0x0004d37  &0Fp
+0x0004d70   w`h
+0x0004e01  !2F;F
+0x0004e1e  9F4"@F
+0x0004e2a  1F4"8F
+0x0004e36  IF4"0F
+0x0004e46  8FAF2F
+0x0004ec5  "J`O
+0x0004ecd  bAj!
+0x0004f13  vAvAj
+0x0004f83  `ii1
+0x0004f94  0F0F
+0x0004fa8  )h'O
+0x0004fe5  A(hA`
+0x000505d  rpGp
+0x000507f   )F r F
+0x000508d  !!rp
+0x000509b  bAbO
+0x00050c5  `aiq
+0x00050d8  0E(F
+0x0005181    rah
+0x00051ee  (F!F
+0x0005265  @pG 
+0x000526b  hAiA
+0x0005272  AapG-
+0x000528c   i)F
+0x00052b4   h@h
+0x00052dc   h)FF` F
+0x0005314   h)FH
+0x000531a   h@h_
+0x0005372  F` F
+0x00053fe  !i h
+0x0005578  Jb)FBF
+0x00055cd   pGP
+0x0005686   hEh
+0x000569b  D!hIh
+0x00056fa  (i"F0D
+0x00057fb  & F1F
+0x000588d  (fc0
+0x00059e4   F!!
+0x0005a5a  'P F
+0x0005b0f  "8)!
+0x0005c59  h@hpG
+0x0005cb9   pG8
+0x0005ccf   pG@
+0x0005ce7   pG0
+0x0005cfb   pGh
+0x0005d8f   pGX
+0x0005df6  BfIh
+0x0005e3d  !AepGP
+0x0005e7f  bpG0
+0x0005ea1   pGO
+0x0005fcd  e(F!F
+0x0005ff7  d0F!F
+0x0006000  0F!F
+0x00062ba   hEI
+0x00066d4  6 Ya
+0x0006763  * hdK@
+0x0006780   h]K@
+0x0006798   hWK@
+0x00067b4   hPK@
+0x000694d  0PCQC
+0x0006983  L h@
+0x00069c3  4 h[
+0x0006b8c   F`!O
+0x0006b9e  pGpGp
+0x0006c3a  $ pG
+0x0006cb4  8  *
+0x0006cbb  #bhR
+0x0006d11  hKao
+0x0006d3c  pGpG
+0x0007059  GIK~
+0x00071bb  ` F!y
+0x00071cc  !{ F
+0x0007421   pGp
+0x0007462   h)FO
+0x0007506   F9F2F
+0x000756a   F9F2FCF
+0x000772c   F1F*F
+0x0007857  GSHO
+0x0007c20  tHuJuO
+0x0007c2b  `rH !
+0x0007c4b  !&+05;@F
+0x0007d32  1O !
+0x0007d3e  /H8`
+0x0007d4f  #)/7
+0x0007d58   x'I
+0x0007d64   h$I
+0x0007d70   h!IH`$
+0x0007dfa  @ xxEEk=
+0x0007efb  F?H>N
+0x000802a  30Ch
+0x00080f3  !A` F
+0x000812b  qA` F
+0x000828b  h+C3C
+0x00082f5  @pGpGpGpG
+0x0008327  PpGpG
+0x0008531  dpG0
+0x00085e3  ! p(h
+0x00086a4   F8!
+0x000884d  ,Jz@
+0x0008949  ` F)F
+0x0008952  !y iY
+0x0008a40  &  F
+0x0008d03  %(F|
+0x0008d4a  @ HCTP-
+0x0008d8e  5pVF#CFF
+0x0008def  06h~`
+0x0008f5e  ?!2JR
+0x0008fac   F2F
+0x0008fb9  F F)F2F
+0x0009049  HChC
+0x00090cf  @"CA
+0x0009188  #J$N!K
+0x0009209  C!@1C
+0x0009309  C DSL
+0x000934b  "@xO
+0x0009376  |5,D
+0x0009435  `Sh@
+0x0009451  CS`pG
+0x0009649  bBjc
+0x0009673  eAmb
+0x00096a7  x#yey
+0x00096e8  B!"z
+0x00096f7  !!paz
+0x0009900  H  b
+0x0009a11  HAh!
+0x0009a8c  *&(F
+0x0009a98  (F1F"F
+0x0009b5e  )&(F
+0x0009bec  (FIF
+0x0009c16  (FIF2F
+0x0009c4a  (h<F
+0x0009cf9  @pG(
+0x0009d25  F2ij
+0x0009d64  =F@/ZF
+0x0009d78  Hb0F2!
+0x0009d94  3h[h@
+0x0009df7  x ha
+0x0009dfe  "I `
+0x0009e3c  bhah#h#
+0x000a1bd  ` hC
+0x000a1c8   `7H
+0x000a27d   pG_I
+0x000a30e  =N0h 
+0x000a60b  @ ` h@
+0x000a613  P ` h 
+0x000a61b  0 ` h ` h 
+0x000a628   ` h@
+0x000a66c  zH)F:F
+0x000a68a  sH)F:F
+0x000a78b  0>H)F
+0x000a85b   LP cycles %d, thd0 %d, thd1 %d, scale %d
+0x000a892  HCset ave
+0x000a89c  LPCycles: %d, ave=%d, count=%d tmp=%d
+0x000a982  (hAh!
+0x000a9b3  &(hf`
+0x000aa7f   pG`} 
+0x000aa87    u F
+0x000aa95   `u F
+0x000aaa3  !aup
+0x000ab01  apGp
+0x000ab2d  H!h0@H`
+0x000ab53  !!u`u(Fp
+0x000ab73  F u h
+0x000abc5  ""uaup
+0x000ad1f  G<@,C
+0x000ad25  M+@#C
+0x000ad2d  T4@Ni#C
+0x000ad36  @T4@#C
+0x000ad52  #CLj
+0x000adce   hAlA
+0x000aeeb  a`e  
+0x000af40  `f  
+0x000af72  l ,XR
+0x000afd3   HAL_UART_ErrorCallback
+0x000b012   h/M
+0x000b067  MBh"
+0x000b0b9    !`g
+0x000b11e  X0je
+0x000b1b3   HAL_UART_RxHalfCpltCallback
+0x000b228  (h@!
+0x000b24b   pGpGp
+0x000b25a  !H `!I
+0x000b40e  A` k`
+0x000b591  "@xH` F@!
+0x000b6b2  70!+
+0x000b6d0  70"+
+0x000b753  @B` F
+0x000b8a9  F FAF
+0x000b8d0   F)F:F3F
+0x000b8ea  " @!
+0x000ba01  F" @!
+0x000ba41  I"JO
+0x000ba54  !h01
+0x000ba8e  zp9F2F+F
+0x000bb26  zq2F+F
+0x000bc08   F)F:FKF
+0x000bc22  ! @!
+0x000bd31  F! @!
+0x000bd52  !b*I
+0x000bd70  $I%JO
+0x000c01f   LCDC1_IRQHandler
+0x000c037   LCDC error code %x
+0x000c1e4  !P+C
+0x000c587  @@$*
+0x000c827   SendLayerDataCpltCbk
+0x000c867   SendLayerData Error
+0x000c89a  wj0F
+0x000c9d4  zr+D
+0x000ca24  @! h
+0x000ca5d  =>Dg
+0x000ca62  $h>D
+0x000ca6a  FF5C
+0x000cc5f   @x}
+0x000cc65   pGpG
+0x000cc87  h\h$
+0x000cc8d  4"CZ`
+0x000cca9  4"CZ`J
+0x000ccc5  $"CZ`
+0x000cce1  D"CZ`
+0x000cd52  ClTh$
+0x000cd5a  #CS`
+0x000cd61  hBh"
+0x000cdb8  `g F
+0x000ce7f  AAh.J
+0x000cfc0   hAh
+0x000d00e  gHgI
+0x000d07b  A2DO
+0x000d271  DpGHA
+0x000d2ce  Ch0F
+0x000d302  @F!FRF
+0x000d30c   %+F
+0x000d3d0  dHeN
+0x000d3dc  cHdI
+0x000d3e3  GcHdIdJ
+0x000d3eb  GdHcI
+0x000d3fe  YHYN
+0x000d40a  XHXI
+0x000d411  GXHYJ[
+0x000d419  GYHWI
+0x000d42c  MHNN
+0x000d438  LHMI
+0x000d43f  GLHNJQ
+0x000d447  GMHLI
+0x000d462  '``b`~x
+0x000d478  :H;M
+0x000d484  9H:IP"
+0x000d48b  G9H;JP
+0x000d493  G:H9IP"
+0x000d544  0H)F
+0x000d583   name
+0x000d58c  path
+0x000d594  Error: db sector size (%u) MUST align with block size (%u).
+0x000d5d4  (db->sec_size & (db->sec_size - 1)) == 0
+0x000d635  Fh~*h
+0x000d643   (v x
+0x000d697   KVDB
+0x000d6a0  TSDB
+0x000d6a8  Error: %s (%s@%s) is initialize fail (%d).
+0x000d6d7   FlashDB V%s is initialize success.
+0x000d6fc  2.0.0
+0x000d71e  gHgL
+0x000d72f  FdH)F
+0x000d735  GdHdI@
+0x000d79d  FIH)F
+0x000d7b2  BHBL
+0x000d7c3  F?H)F
+0x000d7fc  QF3F
+0x000d81c  'H(L
+0x000d82d  F%H)F
+0x000d856  XF)FZF
+0x000d8af  G(F!
+0x000d8d7   All sector header is incorrect. Set it to default.
+0x000d942  BHBI
+0x000d949  GBHKI
+0x000d95e  1F*F
+0x000d9a1  @!Tp
+0x000d9df  G%H$I
+0x000da18  (F9F"F
+0x000da57   status_index < status_num
+0x000daa2  @!(F
+0x000dac1  J(F?!
+0x000daef  F F)F
+0x000db10  JF3F@
+0x000db3f   flashdb_read: %s len %d %d time %d (ms)
+0x000db6f   _flashdb_read
+0x000dc1f  laCbC
+0x000dc4d  lACCC F
+0x000dc92  Ri8F
+0x000dcc7  #8FIFBF
+0x000dce6  @0Lh
+0x000dd20  TF F
+0x000ddc2  Ri8FYF
+0x000ddd1  #IFBF
+0x000ddf2  @0Mh
+0x000de2c  UF(F
+0x000de8b  5(Fp
+0x000de93   _pin_control
+0x000ded7   _pin_read
+0x000df12  Ch F
+0x000df1f   _pin_write
+0x000df60  (` F
+0x000df83  FjF(F
+0x000df8e  0hjF
+0x000e00b   _rt_scheduler_stack_check
+0x000e02b   app_watch
+0x000e038  thread:%s stack overflow
+0x000e067  F#!*F
+0x000e0a8  6P!F#F
+0x000e0db   priority < RT_THREAD_PRIORITY_MAX
+0x000e100  _rt_thread_init
+0x000e11c  BhJ`Bh
+0x000e18f   mode < 0xff
+0x000e22f  G%h F
+0x000e277   Trigger a GC check after alloc KV failed %d.
+0x000e2c7   pG@i
+0x000e323   api_lcd_close
+0x000e337   close
+0x000e340  close done.
+0x000e3bc  PS(F
+0x000e46f  :::::
+0x000e4e3  H1F"F
+0x000e510  Ei)z
+0x000e67a  RH``O
+0x000e6bc  @H I@
+0x000e70f   xt_test_log RTGRAPHIC_CTRL_SET_BRIGHTNESS
+0x000e74b   Set assert_timeout %d
+0x000e764  Set lcd present %d
+0x000e778  args != NULL
+0x000e788  idle mode on=%d
+0x000e79f   HAL_OK == err
+0x000e7b0  info != RT_NULL
+0x000e81f   api_lcd_draw_rect
+0x000e8ce   F !
+0x000e8f7  t"I#J
+0x000e94b   xt_test_log api_lcd_init =%d
+0x000e96f   drv_lcd.mq
+0x000e98b   RT_EOK == ret
+0x000e99c  lcd_draw
+0x000e9a8  lcd_msg
+0x000ea33   api_lcd_open
+0x000ea47   open
+0x000ea50  Close LCD to save power
+0x000ea68  open done.
+0x000eb3b   0 == p_drvlcd->sem.value
+0x000ebb3   aysnc_send_cmplt_cbk
+0x000ec43   pwm_config ch=%d,peroid=%d,pulse=%d
+0x000ec6b   backligt_get
+0x000ec7c  backligt_get %d%
+0x000ec97  Hd-(
+0x000ecf3   backligt_set %d%
+0x000ed0f   backligt_set
+0x000ed30  battery_charger_init ok!
+0x000ed88  %s: len %d 
+0x000ed9b   %s: volt %d
+0x000eed0  (F1F
+0x000eefd  l/J#F
+0x000ef5f   %s time base init failed
+0x000ef7c  %s clock init failed
+0x000ef94  %s pwm init failed
+0x000efab   %s init failed
+0x000efbf   %s register failed
+0x000f0d2  p@`G
+0x000f1b3   g_charge
+0x000f1c0  charge_init
+0x000f204  0H1O
+0x000f209  G&h F
+0x000f213  F.H1F
+0x000f223  G F)F
+0x000f234  $H%O
+0x000f243  F"H1F
+0x000f249  G#H#I@
+0x000f2e3   Recovery the KV successful.
+0x000f373   check_and_update_part_cache
+0x000f423  Gih F
+0x000f468  !F0F
+0x000f486  @FIF@
+0x000f4b8  gpio
+0x000f4c0  check_wsr_pin
+0x000f53c  pHqN
+0x000f54d  FnH)F
+0x000f5a3  FXH)F
+0x000f5bc  XF1F*F
+0x000f64b  0XF:FIF
+0x000f668  qhXF
+0x000f673   XF9FSF
+0x000f6a2  XFQF
+0x000f6f4  KV00
+0x000f713   Trigger a GC check after created KV.
+0x000f73c  Error: The KV size is too big
+0x000f75c  Error: The KV name length is more than %d
+0x000f7ad  `1FN(
+0x000f7bb  [ FCF*F
+0x000f7cd   "F3F
+0x000f7fc  *FCF
+0x000f83a  QFHF
+0x000f844  HFQF*F3F
+0x000f86e  *F3F
+0x000f8b2  !\9T
+0x000f8e8  BF3F
+0x000f8f4  "F+FA
+0x000f976  008UXF
+0x000f9a2  1!BFC
+0x000fa0f  ?r2 < CVTBUFSIZE - 1
+0x000fa3d  xd(1
+0x000fa71  G!x(C@
+0x000fa78  A00C
+0x000fad5  F F1F(
+0x000fafc   H!O
+0x000fb93   Not found '%s' in KV.
+0x000fbe8  PFYFr"
+0x000fc11  G:zW
+0x000fc33   dfu_app_refr
+0x000fc44  app_refr [%s] app is not start cur %d
+0x000fc6c  app_refr [%s] state %d
+0x000fc87  O>O?M
+0x000fcd0  /H0I3"
+0x000fcda  5h9h(F
+0x000fcfe  5h(F!F
+0x000fd97   dfu_app_destory
+0x000fda8  Main
+0x000fdb0  app_destory [%s] 
+0x000fdc4  runing_app
+0x000fdd0  app_new [%s] 
+0x000feb6   F!F
+0x000fec1  + F!F
+0x000fecd  N)F "0F
+0x000ff26  SL ~
+0x000ff73   dfu_ctrl_error_handle
+0x000ff94  ha F
+0x000ff9c  6H7M
+0x000ffdf  F&H1I
+0x000fff1  "&v&p
+0x001007f   SIF_DFU
+0x001008f   nvds init failed !!!
+0x00100ab   backup mode %d
+0x00100bc  ota state %d
+0x0010151   `p"
+0x001017a  4$hh
+0x00101a5   `pb
+0x00102ec  hx (
+0x0010312   FAFRFKF
+0x0010360  _M(F
+0x00103b8  SIiK
+0x00103fc  BIXK
+0x0010460  )I?K
+0x001048a  KHKI
+0x00104e3   env->mode == DFU_CTRL_OTA_MODE
+0x001050b   dfu_ctrl_reset_handler %d
+0x0010528  dfu_reboot_install
+0x001053c  dfu_ctrl_boot_to_user_fw already
+0x0010587   dfu_offline_install_lite
+0x0010623   err == FDB_NO_ERR
+0x0010638  dfu_ctrl_update_prog_info
+0x0010682  8F2F
+0x00106fc  #h)h
+0x0010704  HFRF
+0x0010744   h)h
+0x0010749  D(`0F
+0x0010754  temp_compress_buf
+0x001076f  PHAL_OK == r
+0x001077f   *total_uncompress_len >= *pksize
+0x00107b8  8F1F*F#F
+0x0010804  !hd"QC
+0x0010853  #d [)8
+0x0010873   dfu_event_dec: event %d 
+0x00108df   !F p
+0x00108fb   dfu_flash_exit_msg_send
+0x0010973  %%$O
+0x0010aef   dfu_gui
+0x0010b93   gui_sema
+0x0010ba0  dfu ui msg queue
+0x0010bb4  g_dfu_gui.msg_queue
+0x0010bc8  dfu_gui_page_init
+0x0010bdf   lvsf_screen_clean: screen_width %d screen_height %d
+0x0010c68  IFBF
+0x0010ca3  KBF``
+0x0010ccf  OBF `1
+0x0010ce7  G5DBF
+0x0010d00   a`h
+0x0010d08  `a F
+0x0010d13   dfu_gui_percent_create
+0x0010d5d   `` h
+0x0010d87   dfu_gui_percent_del
+0x0010dce  d!LJ
+0x0010df8  Ah h
+0x0010e10  Ah`h
+0x0010e43  G F)F2F
+0x0010e52  d +I
+0x0010ec4  img->unit && img->decade && img->symbol
+0x0010eec  dfu_gui_percent_refresh
+0x0010f63  D`h1
+0x0010f77  D h*F1
+0x0010f87  h*F1
+0x0010fac  img->decade && img->unit && img->symbol
+0x0010fd4  dfu_gui_percent_set_pos
+0x00110a3   dfu_gui_process: type %d 
+0x00110c0  dfu_gui_process: close lcd succes
+0x00110e7   dfu_gui_draw_done_cb
+0x0011100  dfu_gui_sem_deinit
+0x001113c  dfu_gui_rel_msg
+0x001118a  9F*F
+0x001120f   msg
+0x0011223   %s: type %d data len %d wait_suc %d
+0x0011248  %s: wait send succes...
+0x0011260  dfu_gui_send_msg_to_ui fail: gui is not initialized !
+0x001129f  HiF "
+0x00112c3  F !@F
+0x00112fa  HFAF "
+0x0011304   FAF:F
+0x0011428  YFCF2F
+0x0011446  0FYF*FCF
+0x0011615  -&F)F
+0x001162b  HyI@
+0x001166a  oHiIO
+0x00116a8  4F\I\K
+0x00116e6  OHJI@
+0x001173a  0F*F
+0x0011762  1H+I@
+0x001177e  OF(D
+0x00117e3   HrHh
+0x00118f1  BQFZF
+0x0011904  7F F;F
+0x0011ae7  .2F,FNF
+0x0011b01  HsI@
+0x0011b3e  rHcI@
+0x0011b57  "\FNF
+0x0011b6f   NFZF
+0x0011b7e  _HRI_K
+0x0011bb8  RHEI@
+0x0011c14  @F*F
+0x0011c3c  2H$I@
+0x0011cd3   dfu_image_install_flash_lite AFTER
+0x0011d73   dfu_link_sync_end, no timer to stop
+0x0011df8  2H1I@
+0x0011e14  (h,I
+0x0011e3b  3.Dwz
+0x0011e7f   dfu_offline_header_alloc image_count info_len %d, %d
+0x0011eb8  p_data
+0x0011ec7   FCESmagic error
+0x0011ef0   " F
+0x0011f1e  !H!I@
+0x0011f2c   F "
+0x0011f4b   dfu_ota_bootloader_ram_run_set %d
+0x0011f74  FCESdfu_ota_bootloader_ram_run_set not ready
+0x001200b   dfu_packet_erase_flash dest 0x%x, size %d
+0x001205a  0D)F"F
+0x00120bf   dfu_protocol_session_close
+0x00121c3   Exit lowpower mode err %d
+0x0012207  G4h0F
+0x0012211  FcH!F
+0x001226a  0F)F
+0x0012287  FEHIF
+0x00122cb  F4H!F1L
+0x00122db  G0F)F
+0x00122f9  F)H!F&L
+0x0012301  GBHBI@
+0x0012310  @HBF
+0x0012315  G0F9F*F
+0x0012326  yh0F
+0x0012353  G-H.I@
+0x001235d  Gyh-
+0x0012365  h0F9F
+0x00123a3   do_gc: check_ok %d dirty %d
+0x00123c4  do_gc: name %.*s start %x crc_is_ok %d status %d
+0x00123f8  do_gc: statue %d
+0x0012417   Collect a sector @0x%08X
+0x0012437   do_gc
+0x00124cb   OEO
+0x001255c  yHhI@
+0x00125be  NFaHbIbJ
+0x0012652  @IRK
+0x00126b5  M'I,K
+0x00126c6  *H)F@
+0x00126f0  pixels != NULL
+0x0012703   (x0 <= x1) && (y0 <= y1)
+0x0012720  0 == p_drvlcd->draw_lock
+0x0012757   draw_core timeout
+0x0012773   draw_core buf=%x done, cost=%d(rt_ticks)
+0x00127c7   epic
+0x00127d0  RT_EOK == err
+0x00127e0  drv_epic_init
+0x0012813   0 == epic_sema.value
+0x001282c  drv_epic_release
+0x00128d0  2HQF
+0x00129a3   trigger_pin_num < MAX_PIN_INPUT_CNT
+0x0012a15  ':I F)F
+0x0012a52  kI'hO
+0x0012a6a  !hcH
+0x0012a86   h\O
+0x0012a98  YI'h
+0x0012aa6  ,!(F
+0x0012b51  DHc3
+0x0012b66  zrbC
+0x0012b7c  zrPC
+0x0012bd0  configuration->channel > 0
+0x0012bec  drv_pwm_control
+0x0012c07   psc %d, Period %d,
+0x0012c1c  Pulse %d
+0x0012c50   h(D@k
+0x0012cb3   %x channel %d config failed
+0x0012d6f  K;F"F
+0x0012d85  F(F1F
+0x0012da9  F F9F
+0x0012db2  JFSF
+0x0012dea   F9FS
+0x0012e6e  HFQF"F;F
+0x0012e8c  HFQF
+0x0012f38  "F+F
+0x0012f7f  ;|deta| <= 1.0
+0x0012f90  rtc change from %d to %d (a=%.4f b=%.4f c=%.4f delta_sum=%.4f)
+0x0012fdb   Get initial cycles: %d rtc=%.4f
+0x0013043   Enter lowpower mode err %d
+0x0013083   epic_done_callback
+0x001313d  GPF!F
+0x0013153   fal_device_register
+0x0013183  L x(
+0x00131a9  FpG|
+0x0013209  [32;22m[I/FAL] 
+0x001321c  Flash Abstraction Layer (V%s) initialize success.
+0x0013253   fal_init
+0x0013260  Flash Abstraction Layer (V%s) initialize failed.
+0x00132cb   ef+O
+0x00132da  &H f
+0x0013321  G(F!F
+0x0013347  GcH!F
+0x001338f   Error: no memory for create FAL MTD NAND device
+0x00133e5   ee`d
+0x001341a  !H!I
+0x0013435  G(H!F
+0x0013457  G Fp
+0x0013467   The FAL MTD NOR device (%s) created successfully
+0x00134a7   Error: no memory for create FAL MTD NOR device
+0x0013501  rHFAF
+0x0013509  k8H1F*F
+0x0013511  G4M(F
+0x0013517  GHFAF@
+0x001354c  `kJk)F0D
+0x00135ab   Partition erase error! Flash device(%s) erase error!
+0x00135ef   Partition erase error! Partition address out of bound.
+0x001364f  L xH
+0x0013665    p`h
+0x00136e1  F*F0D
+0x001373f   Partition read error! Flash device(%s) read error!
+0x001377f   Partition read error! Partition address out of bound.
+0x00137da  HFAF
+0x00137e1  k9H1F*F
+0x00137e9  G5M(F
+0x00137ef  GHFAFO
+0x0013887   Partition write error! Flash device(%s) write error!
+0x00138cb   Partition write error! Partition address out of bound.
+0x001392b  :l@S
+0x001395c  EHFO
+0x001396b  FCH)F
+0x0013971  GCHCIO
+0x001398e  jF FQF
+0x00139a7  G'h F
+0x00139b1  F2H9F
+0x00139c1  B0a8
+0x00139d0   FBF+F
+0x00139de  %H%N
+0x00139ed  F#H)F
+0x0013a1d  %5aE
+0x0013a8b   can't find_kv: %s !!!
+0x0013aa4  find_kv: value len %d
+0x0013abc  0 != read_len
+0x0013acc  fdb_kv_get_blob
+0x0013b05  F.H9F
+0x0013b27  # F)F
+0x0013b6d  G!h"H
+0x0013bcf   FDB_NO_ERR == result
+0x0013be8  fdb_kv_set_blob
+0x0013c6c  =N`a0x
+0x0013c74  <H=O
+0x0013c83  F:H)F
+0x0013c89  G:H:I@
+0x0013c93  Gai9
+0x0013caa  /H/O
+0x0013cb9  F-H)F
+0x0013cbf  G,H-I@
+0x0013cc9  G3H3I#J
+0x0013cd1  G3H!I@
+0x0013d41  F F1F
+0x0013d54  %s: %s
+0x0013d7b   The oldest addr is @0x%08X
+0x0013da3   KVDB size is %u bytes.
+0x0013e04  XF@!
+0x0013e10  0FZF@#
+0x0013e1a  PFYFJF
+0x0013e58  0FQF"F
+0x0013e64  #m0FQFJF
+0x0013eb1    pp
+0x0013f4e  eHeO
+0x0013f53  G.h(F
+0x0013f5d  FcH1F
+0x0013f63  GbHcI@
+0x0013f83  h(F!F
+0x0013fbb  w!F2F
+0x0013ff3   FDB0
+0x0014046  'H'N
+0x001405b  G$H%I@
+0x00140f7   gc_collect begin
+0x001410f   The remain empty sector is %u, GC threshold is %d.
+0x0014147   gc_collect end
+0x0014159  H@0pG
+0x00141e0  !F:F #
+0x00141fe  KFHE
+0x001434e   h@h`
+0x0014377   epic->State != HAL_EPIC_STATE_BUSY
+0x001439f   epic->hezip->State != HAL_EZIP_STATE_BUSY
+0x00143da   `> 
+0x001440c  !hEa
+0x0014453  F"FF
+0x0014497  h(a8ihaxi
+0x00144b2  0FC!
+0x00144ce  GHGNAF
+0x0014607   r04: 0x%08x
+0x0014618  r05: 0x%08x
+0x0014628  r06: 0x%08x
+0x0014638  r07: 0x%08x
+0x0014648  r08: 0x%08x
+0x0014658  r09: 0x%08x
+0x0014668  r10: 0x%08x
+0x0014678  r11: 0x%08x
+0x0014693   hard fault on thread: %s
+0x00146d0  (H)I@
+0x00146dc  (I'H
+0x00146f3  f1xI
+0x0014857   i2c_bus_control
+0x0014887   i2c_bus_device_close
+0x00148b4  0F)F"F
+0x00148c7   i2c_bus_device_control
+0x0014903   i2c_bus_device_open
+0x001493e  8F#F
+0x0014a3e  8FBF
+0x0014a5f  00e8F1F
+0x0014a6a  0F)FJF
+0x0014a84  \D8FAF"F
+0x0014ac5  iBj2
+0x0014afb   display off
+0x0014b57   display on
+0x0014bb0  3L@O<
+0x0014bcc  :I;K
+0x0014bfb  G0l1K
+0x0014c83   Error, Clear p_drv_ops %x, sem_v=%d
+0x0014ca8  irq_en=%x
+0x0014ccf   LCDC LAYER0 CFG=%x,TL=%x,BR=%x,SRC=%x,DEC=%x
+0x0014d00  LCDC LAYER1 CFG=%x,TL=%x,BR=%x,SRC=%x
+0x0014d57   HW close
+0x0014d67   HW close done.
+0x0014d7b  C=I>
+0x0014dce  =M=N
+0x0014df7  iAh F
+0x0014e77   HW open
+0x0014e83   Init LCD %s
+0x0014e90  Try registered LCD driver...
+0x0014eb0  Froce LCD missing!
+0x0014ecb   unknow lcd!
+0x0014ed8  Try lcd %s, read id:%xh, expect:%xh
+0x0014efc  Found lcd %s id:%xh
+0x0014f10  HW open done.
+0x0014f7f   Rotate %d degree
+0x0014fa4  Unknow
+0x0014ff1  i@jh
+0x0015023   set brightness %d
+0x001504e   FAF "O
+0x001505e  HF9F@
+0x0015092  (F9F@
+0x0015105  H9F@
+0x0015194  sH9F@
+0x00151f2  \H9F@
+0x0015229  GMNPFt
+0x0015238  JH9FO
+0x00152aa  /H/IO
+0x001536f   (new_x1 - new_x0 + 1) <= drv_lcd.p_drv_ops->lcd_horizonal_res
+0x00153b0  (new_y1 - new_y0 + 1) <= drv_lcd.p_drv_ops->lcd_vertical_res
+0x0015420  q_idx < IPC_HW_QUEUE_NUM
+0x001543c  lcpu2hcpu_notification_callback
+0x0015493   lp_timer_counter_get
+0x00154b6  -H-I@
+0x00154c4  +H*I@
+0x00154e4  $H&h
+0x00155f7   lp_timer_init
+0x001564f   lp_timer_start
+0x0015663   LPTIM start failed
+0x0015697   lp_timer_stop
+0x0015717  r F)F
+0x0015732   F)FO
+0x00157b7   lvsf_lcd_deinit
+0x00157c8  lvsf_sem_deinit
+0x00157e1  L `(
+0x001584b   dfu_lcd_device != NULL
+0x0015864  lvsf_lcd_init
+0x0015874  dfu_gui_epic
+0x0015884  lvsf_disp_def
+0x0015894  lvsf_disp_init
+0x00158c6  *h#K
+0x0015908  (hqc)F@
+0x0015939  &0F|
+0x0015940  screen != RT_NULL
+0x001595a  _0new_img
+0x001598b   lvsf_img_del
+0x0015ac7  pggg`
+0x0015b2d  I"F+F
+0x0015b47   img->output_buf.data
+0x0015b7b   lvsf_img_get_height
+0x0015bab   lvsf_img_get_width
+0x0015bdb   lvsf_img_get_x
+0x0015c07   lvsf_img_get_y
+0x0015c47   lvsf_img_screen_clean
+0x0015c88  "Fhh
+0x0015d0e  *h7K
+0x0015d64  #M$I
+0x0015e03   %s: the source is same and return ! 
+0x0015e93  !2F+F
+0x0015ed3   (rt_graphix_ops(lcd)->set_window) != NULL
+0x0015f33   lvsf_scr_get_height
+0x0015f73   lvsf_scr_get_width
+0x001615c   FSF
+0x00161b1  < FSF
+0x0016283   RT_EOK == rt_err_v
+0x001629b   i2c sem timeout!
+0x00162b0  bus err:%d, xfer:%d/%d, i2c_stat:%x, i2c_errcode=%x
+0x00162e4  reset and send 9 clks
+0x0016332  A!(F
+0x0016348  PF)F
+0x00163b0  "F3F
+0x00163ce  PFYF
+0x00163dd   DF@B
+0x0016400  PF[FAF
+0x0016473   Moved the KV (%.*s) from 0x%08X to 0x%08X.
+0x001652a  "">Kb
+0x001656f  !AgO
+0x001657b  !Ag'I
+0x0016587  !Ag&I
+0x0016591  !%3Ag
+0x001659d  #Cg#K
+0x00165a9  #Cg"K
+0x00166c3  J 1 9
+0x00166cc   0 )
+0x001674c  sNrI
+0x00167a0  gi F
+0x00167cc  ;L`h
+0x00167f9   ``C
+0x001680a  qhHh
+0x0016811  hd"QC
+0x0016841  ` Iph
+0x0016854  8x#N!I
+0x00168a1  Hd,(
+0x00168a6  d$"F
+0x00168c7   %s:install result %d
+0x00168e7   %s:install percent %d
+0x0016900  p_install
+0x001690c  on_start
+0x0016924  internal_ver >= 0
+0x0016938  dfu_install_page_create
+0x001696f   pGo
+0x0016a33   mtd_nand_readpage_with_offset offset + length over page %d
+0x0016b1d  !By F
+0x0016b6d   pG-
+0x0016b7f  & FIF*F
+0x0016ba3  2!h@F
+0x0016bd7   Error: Alloc an KV (size %u) failed after GC. KV full.
+0x0016cae   F+!
+0x0016ce3  "@h F
+0x0016cee   h@h i
+0x0016e03   ulog.output_locker.hold == 1
+0x0016e24  output_lock
+0x0016f4f  aAha`@h
+0x0016f6f  aH``h
+0x0016f7b   mem >= heap_ptr
+0x0016f8f   mem < heap_end
+0x0016fa0  mem->used == MEM_UNUSE
+0x0016fdb   pmicos
+0x0016fe4  drv.pmic
+0x0016ff0  PMIC Os init
+0x00170a0  UESF
+0x0017148  0123456789abcdef
+0x001715c  0123456789ABCDEF
+0x00171d7   DFU RC10K cur:%d, ave:%d
+0x0017270  1]8F
+0x0017294  qHrL
+0x00172a5  FoH9F
+0x00172e6  ]H]L
+0x00172f7  FZH1F
+0x0017324  MHNM
+0x0017335  FKH1F
+0x001733b  GcHdI@
+0x00173c2  +F D
+0x00173d0  0FYF*F
+0x00173fc  @F)F
+0x001744f   %02x 
+0x0017467   read_kv: addr %x kv_len %x max %d %d
+0x0017490  calc_crc32 == kv_hdr.crc32
+0x00174af   read_kv: kv_len %d max %d
+0x00174d7   kv->len != KV_HDR_DATA_SIZE
+0x001759a  PF1F
+0x001763e  cLcNdM
+0x0017658  PFAF
+0x0017680  PFIFBF
+0x00176a5  FLH9F
+0x00176cf  FAH9F
+0x001771d  1;F 
+0x0017734  %L&N&MO
+0x0017755  F H9F
+0x0017763  GPFAF
+0x00177f3   sector
+0x00177fc  FDB0Error: The KV (@0x%08X) CRC32 check failed!
+0x0017830  kv_obj.crc_is_ok
+0x001792b   rt_adc_disable
+0x001796f   rt_adc_enable
+0x00179b4  main
+0x00179bf   tid != RT_NULL
+0x00179d0  rt_application_init
+0x0017a07    p6
+0x0017a22  )FJFCF
+0x0017a42  @F)FJF
+0x0017a5f   Assertion failed at function:%s, line number:%d ,(%s)
+0x0017a98  Assertion failed at address: 0x%08x
+0x0017ac0  Previous ISR enable %x
+0x0017b2c  %d F
+0x0017b38  ops != RT_NULL
+0x0017b48  rt_charge_register
+0x0017b83    `T
+0x0017baf   rt_completion_done
+0x0017bef   rt_completion_init
+0x0017c10  .H/I$"
+0x0017c25  F(hO
+0x0017c4b   0c0F
+0x0017c7c  IF@"
+0x0017cd3   rt_list_isempty(&(completion->suspended_list))
+0x0017d04  Function[%s] shall not be used in ISR
+0x0017d69  H@hpG
+0x0017d96  u` Fp
+0x0017dfb   rt_data_queue_init
+0x0017e44  1 2`
+0x0017e4e  Ih!`
+0x0017e5f   rt_data_queue_peak
+0x0017e84  UHVI
+0x0017efd   (c(F
+0x0017fe3   data_ptr != RT_NULL
+0x0017ff8  size != RT_NULL
+0x0018018  CHDI<"
+0x001805c  4H9F
+0x0018064  3H9FM"
+0x0018200  7F?h
+0x0018238  information != RT_NULL
+0x0018250  rt_device_find
+0x00182bd  "(u(F
+0x00182d3   timer->ops != RT_NULL
+0x00182ec  timer->info != RT_NULL
+0x0018324  %H&I
+0x0018338  "H!I
+0x0018355  H!F2F
+0x001838d  &(@ 
+0x00183cb   dev->ref_count != 0
+0x0018466  8F1F
+0x0018531  @`GO
+0x0018593   _serial_fifo_calc_recved_len
+0x00185df  O~H9F
+0x00185e8  zH9F@
+0x0018632  gNeH1F
+0x001863c  eH1F@
+0x0018654  ^M`H)F
+0x001865e  ]H)F@
+0x001867c  TMWH)F
+0x0018686  SH)F@
+0x00186a1  HKI@
+0x00186b7  HEI@
+0x00186d7   8cAH
+0x00186f9  H5I@
+0x0018757  N"H1F
+0x0018761  H1F@
+0x00187b1  k0`HF
+0x00187f6  /H/I@
+0x0018831  G&FV
+0x0018875  b?hI
+0x0018958  fJ%FID
+0x001895f  F ;U` 5
+0x00189b8  HHMI
+0x00189ea  <H@I
+0x0018a53  F(F9F
+0x0018adf   rt_flash_erase
+0x0018b3f   rt_flash_lock
+0x0018c32  (F1FBF
+0x0018c47   rt_flash_read
+0x0018c6a  1F*F#F
+0x0018cd3   rt_flash_unlock
+0x0018d20  IFZF
+0x0018d62  }i8F
+0x0018da4  8F1FJFCF
+0x0018e01  F8F1FBF+F
+0x0018e3b  F8F1FBFKF
+0x0018e81  I#FXD
+0x0018e87  F :K` 3
+0x0018ec3   rt_flash_write
+0x0018ed8  drv.spi_flash
+0x0018ee8  Allocate buffer %d fail
+0x0018f1a  RNPH1F
+0x0018f24  PH1FO
+0x0018f3a  LHII@
+0x0018f54  GHCIO
+0x0018fd6  AH"I@
+0x0019017  h1FJ
+0x001903f  izj0
+0x001904e  xb0F
+0x0019077   to free a bad data block:
+0x0019094  mem: 0x%08x, used flag: %d, magic code: 0x%04x
+0x00190c4  mem->used == MEM_USED
+0x00190df   HEAP_MAGIC == mem->next->magic
+0x001913f  c(F!F
+0x0019150  ops != RT_NULL && ops->convert != RT_NULL
+0x001917c  rt_hw_adc_register
+0x00191f3   uart1
+0x0019203  PSerial:%x,Chip:%x,Package:%x,Rev:%x  Reason:%08x
+0x0019263  F"FG
+0x001928f   IFH"(p
+0x00192a8  6O@F
+0x00193af   fatal error on ISR
+0x00193c4  fatal error on thread: %s
+0x00193e2   reboot-----3-----
+0x00193f9  IH`pG
+0x0019464  flasH8
+0x001948e   reboot-----1-----
+0x00194e0  qh8F@
+0x001951d  h8FBF
+0x0019526  8F)F
+0x001957b   HAL_OK == ret
+0x001958f   i2c_sema[i]
+0x001959f  L@! F
+0x00195cb   lcdlight
+0x001964f   lcd
+0x001966e   reboot-----2-----
+0x001969e  PNPLR
+0x00196d5   DLU
+0x0019765  $ IDK
+0x0019778  !F(F
+0x0019788  =I(F
+0x00197eb   PSCLR=0x%x DivAI=%d DivAF=%d B=%d
+0x0019810  RTC use LXT RTC_CR=%08X
+0x0019830  RC10K Freq=%dkHz, cycle=%d, rtc ppm=%d
+0x001985c  DIVA=%d, DIVA_FRA=%d, DIVB=%d
+0x0019887   rtc
+0x00198b0  oHyI@
+0x0019984  (F2F
+0x00199b6  7H7I@
+0x00199d3  i F1F
+0x00199db   (`C
+0x00199e3  #8` l
+0x0019a5b  i F)F
+0x0019a73   rt_dma_recv_update_put_index
+0x0019a9b   serial->parent.rx_indicate != RT_NULL
+0x0019b10  serial != RT_NULL
+0x0019b24  rt_hw_serial_register
+0x0019b53   A`pG
+0x0019c2d  s xax
+0x0019c73   result == RT_EOK
+0x0019c88  rt_hw_usart_init2
+0x0019cb5  L `X
+0x0019d2e  !F0u0F
+0x0019d3c  wtd != RT_NULL
+0x0019d4c  rt_hw_watchdog_register
+0x0019db4  al(h
+0x0019f0b  $ F|
+0x0019fc2  (hjh
+0x0019fcb  " lCh F
+0x001a00a  1u!F
+0x001a02b   rt_i2c_bus_device_device_init
+0x001a07b  f0F)F"F
+0x001a08c  i2c_bus_lock
+0x001a0f7   rt_i2c_close
+0x001a153  G l1F*F
+0x001a167   rt_i2c_control
+0x001a1c7   rt_i2c_master_recv
+0x001a293   rt_i2c_open
+0x001a2bc  0l)F"F
+0x001a39d  ai`p
+0x001a3f7  !*F3F
+0x001a4af   rt_lcd_format_to_hal_lcd_format
+0x001a4e5  @N@pv~
+0x001a52a  *x0F
+0x001a541  F0F9F
+0x001a626  *zkz
+0x001a683   Unknow cmd %d
+0x001a697   rt_lcd_layer_control
+0x001a6c8  sNrH1F
+0x001a6d2  rH1FO
+0x001a704  gNdO
+0x001a74a  0F9FO
+0x001a7d5  b!FK
+0x001a7fc  g`xaA
+0x001a88a  (FQF
+0x001a8ac  ((lfree == heap_end) || (MEM_UNUSE == lfree->used))
+0x001a8e7   (((rt_uint32_t)mem) & (RT_ALIGN_SIZE - 1)) == 0
+0x001a930  nHoI@
+0x001a946  kHiI@
+0x001a9b2  RHAF
+0x001a9ba  HFAFO
+0x001a9d2  KHAF
+0x001aa50  ,HAF
+0x001aa58  HFAF@
+0x001ab25  `Lh\`
+0x001ab48  !D#D
+0x001ac5f  H1FO
+0x001acd3   rt_object_is_systemobject(&mq->parent.parent) == RT_FALSE
+0x001ad22  zHzI@
+0x001ad38  vHuI@
+0x001ad46  tHqI@
+0x001ad58  pHmI@
+0x001adb4  \H)F
+0x001adbc  [H)F@
+0x001add4  VH)F
+0x001adfa  NH)F
+0x001ae02  JH)F@
+0x001ae6c  8H)F
+0x001ae74  -H)F@
+0x001aee2  !k%c)`
+0x001af37   thread->error == RT_EOK
+0x001af82  )H&I@
+0x001af90  &H#IO
+0x001afba  9h!c
+0x001afc3  !8F*F
+0x001b074  dev != RT_NULL
+0x001b084  rt_mtd_nand_register_device
+0x001b0f7  d(F!F
+0x001b118  rt_mtd_nor_register_device
+0x001b1a7   rt_object_is_systemobject(&mutex->parent.parent)
+0x001b20d   lrp
+0x001b217   rt_mutex_init
+0x001b233  HJI@
+0x001b2eb  77c(F
+0x001b37c  jNiH1F
+0x001b39e  bObH9F
+0x001b3ee  PHMI@
+0x001b404  KHHI@
+0x001b46b   (FYF
+0x001b49c  .F%F!L&H!F
+0x001b4aa  ZH!FO
+0x001b4b0  <r,F5F
+0x001b561  F(F!F
+0x001b597  H9FO
+0x001b5d2  8FAF
+0x001b5d7  "|r=r
+0x001b5f8  J`2`>a
+0x001b652  "F!iR
+0x001b659  ?Y`!i"a
+0x001b67b   !(object->type & RT_Object_Class_Static)
+0x001b6d0  bhJ`bh
+0x001b6e7   rt_object_detach
+0x001b747   rt_object_get_type
+0x001b788  >F6h
+0x001b798  PF)F@
+0x001b7b1  " r F
+0x001b7ce  L`<`g`
+0x001b7e3   obj != object
+0x001b813   rt_object_is_systemobject
+0x001b858  )F"F
+0x001b86f   rt_pin_mode
+0x001b8a4  )F"FCh0F
+0x001b8bb   rt_pin_write
+0x001ba06  8H8I
+0x001ba6d  `2pO
+0x001baef   blk_size < (1L << 24)
+0x001bb4d  `!h!
+0x001bb6b   block->status != RT_RBB_BLK_UNUSED
+0x001bbdf   rt_rbb_blk_get
+0x001bc2b   block->status == RT_RBB_BLK_INITED
+0x001bca3   rt_rbb_destroy
+0x001bcd7  CZZZKQ
+0x001bd7e   ``h@
+0x001bd84  BqHC``
+0x001bda0  rt_rtc_control
+0x001be38  5 1K1N
+0x001be5d  kU`ba;C
+0x001be73   rt_schedule_insert_thread
+0x001beab  /KhS`Kh
+0x001bee3   rt_schedule_remove_thread
+0x001bf81  H!F@
+0x001c017   rt_object_is_systemobject(&sem->parent.parent)
+0x001c0c7  F FP
+0x001c108  PHQIO
+0x001c11e  MHKI@
+0x001c168  9O<H9F
+0x001c172  ;H9F@
+0x001c18e  5HIF
+0x001c196  2HIF@
+0x001c1b8  +HIF
+0x001c1c0  'HIF@
+0x001c1df   bz8c
+0x001c282  :H:I@
+0x001c2a5  rCh F
+0x001c2ab  G%FU
+0x001c2c0  ,H+I@
+0x001c2ec  !H IO
+0x001c2ff   (` 
+0x001c313  bCh F
+0x001c377   serial->serial_tx != NULL
+0x001c3e2   l1F*FCh F
+0x001c3fe   l)F
+0x001c417   rt_serial_control
+0x001c463   rt_serial_init
+0x001c47e  vHvI@
+0x001c4f6  ZHXIO
+0x001c52c   lCh F
+0x001c55a  AH?I@
+0x001c587  d lCh F
+0x001c5a2  0H-IO
+0x001c5b1  d(` 
+0x001c5ef  b%e@
+0x001c647    e 
+0x001c66b   tx_fifo != RT_NULL
+0x001c74e  L@PF
+0x001c75a  LH[IO
+0x001c768  !hOE
+0x001c782  XFJF.
+0x001c796  ZHLI@
+0x001c7f0  &H8I@
+0x001c861  iPFYFJF
+0x001c87b   rt_serial_read
+0x001c88f   _serial_int_rx
+0x001c8a0  (serial != RT_NULL) && (data != RT_NULL)
+0x001c8d7   len <= rt_dma_calc_recved_len(serial)
+0x001c97e  0l)x
+0x001c992  4m)FBFO
+0x001c9ca  0l)FBF
+0x001c9df   rt_serial_write
+0x001c9f0  tx != RT_NULL
+0x001ca00  _serial_int_tx
+0x001ca5d   \ | /
+0x001ca6b   - SiFli Corporation
+0x001ca84  2ef6dc26
+0x001ca90   / | \     build on %s, %d.%d.%d build %s
+0x001cabc  Sep 22 2026
+0x001cac8   2020 - 2022 Copyright by SiFli team
+0x001cb27  F8FP
+0x001cb3a  YFXE>
+0x001cb98  A`qh
+0x001cc85  HAF@
+0x001ccc4  "a08`aG
+0x001cd08  heap
+0x001cd10  mem init, error begin address 0x%x, and end address 0x%x
+0x001cd5c  SP[`
+0x001cf57   rt_object_is_systemobject((rt_object_t)thread) == RT_FALSE
+0x001d030  @FQF
+0x001d05c  A`ih
+0x001d0ab   Function[%s] shall not be used in ISR
+0x001d113   tidle
+0x001d192  8F)F"FCF
+0x001d1b3   stack_start != RT_NULL
+0x001d26b  F8hP
+0x001d27a  IH)FO
+0x001d29c  @H1FO
+0x001d2ba  8NDH1F
+0x001d2c4  6H1FO
+0x001d2e7  H,IO
+0x001d2fd  H'I@
+0x001d333  N'H1F
+0x001d363   Function[%s] shall not be used before scheduler start
+0x001d3a3   Function[%s] shall not be used in Critical
+0x001d447   (thread->stat & RT_THREAD_STAT_MASK) == RT_THREAD_INIT
+0x001d517   thread != &idle
+0x001d581  ` c F
+0x001d59b   (thread->stat & RT_THREAD_STAT_MASK) == RT_THREAD_SUSPEND
+0x001d648  \h"`
+0x001d6f7  iQF0
+0x001d74a  A`yh
+0x001d8b0  `r(F
+0x001d8cf   rt_object_is_systemobject(&timer->parent)
+0x001d943   rt_timer_init
+0x001d978  9H:IO
+0x001d98e  6H4I@
+0x001d9ac  `r/H
+0x001da6f   timer->init_tick < RT_TICK_MAX / 2
+0x001dce5  k9F0F
+0x001dcf6  2F;F
+0x001ddae  HF #
+0x001ddf2  HF '
+0x001de99  k#FVx2F
+0x001deb8  fFHpXF(
+0x001df0a  .  p8FO
+0x001df8c  0bfF!
+0x001dffc   l&!
+0x001e003  %Ch F
+0x001e01f   rt_watchdog_close
+0x001e034   This watchdog can not be stoped
+0x001e06c  0l)F"FCh0F
+0x001e07f   rt_watchdog_control
+0x001e0bb   rt_watchdog_init
+0x001e113   wdt
+0x001e11b   wdt device register failed.
+0x001e153  J5FE
+0x001e1d3   rtc change cycle=%d ppm=%d
+0x001e1f0  rtc reconfig error
+0x001e207   rtc reconfig ok ave=%d
+0x001e2c2   F(!
+0x001e2f2   screen_service_DisplayOff_start
+0x001e316   screen_service_DisplayOff_end
+0x001e34d  F?Iph
+0x001e3a1  G F8!
+0x001e3b8   F*F
+0x001e3ef  #pp F
+0x001e442  D!ppO
+0x001e45f  FZ Z"
+0x001e470  phqI
+0x001e4ac   FQ!
+0x001e4c8   F9!
+0x001e53c   FJ!
+0x001e56a  9N F
+0x001e579  G F9!
+0x001e606  screen_service_IdleModeOn=0x%x,parameter[0]: %d
+0x001e67a  )F,"
+0x001e6c1  G Fr!
+0x001e725  I8pxh
+0x001e7a7  G Fs!
+0x001e7af  G F|!
+0x001e9f7  G F`!P"
+0x001e9ff  G Fa!
+0x001ea07  G Fb!
+0x001ea0f  G Fc!S"
+0x001ea17  G Fd!
+0x001ea1f  G Fe!
+0x001ea27  G Ff!
+0x001ea2f  G Fg!
+0x001ea37  G Fh!
+0x001ea3f  G Fi!
+0x001ea47  G Fj!
+0x001ea4f  G Fk!
+0x001ea57  G Fp!P"
+0x001ea5f  G Fq!
+0x001ea6f  G Fs!S"
+0x001ea77  G Ft!
+0x001ea7f  G Fu!
+0x001ea87  G Fv!
+0x001ea8f  G Fw!
+0x001ea97  G Fx!
+0x001ea9f  G Fy!
+0x001eaa7  G Fz!
+0x001eaaf  G F{!
+0x001ed83  G F!!
+0x001ed8b  G F:!U"
+0x001ed93  G F5!
+0x001eff1  G F`! "
+0x001f009  G Fc!@"
+0x001f039  G Fi!#"
+0x001f051  G Fp! "
+0x001f069  G Fs!@"
+0x001f099  G Fy!#"
+0x001f46f  !*F #
+0x001f555  G\HO
+0x001f56b  GWH?&
+0x001f65a   screen_service_Init_id2=0x%x
+0x001f6a0  ()$#?2*&
+0x001f6c8  +%')!
+0x001f6ce  ?6*$&( 
+0x001f8bb  GaH8&
+0x001f993  G FM!
+0x001f99b  G FN!
+0x001f9a3  G FO!
+0x001f9ab  G FL!
+0x001f9ba   FL!
+0x001f9c1  G&H*!*F
+0x001f9cf  G#H+!*F
+0x001fa40  1')+?>!70&(*?> 7
+0x001fa69  c(' F
+0x001fa89   |!*F
+0x001febc   F`!*F
+0x001fec9  G Fa!*F
+0x001fed7  G Fb!*F
+0x001fee5  G Fc!*F
+0x001fef5   d!*F
+0x001ff03  G Fe!*F
+0x001ff16   Ff!*F
+0x001ff25   g!*F
+0x001ff33  G Fh!*F
+0x001ff41  G Fi!*F
+0x001ff51   j!*F
+0x001ff5f  G Fk!*F
+0x001ff6d  G Fp!*F
+0x001ff7d   q!*F
+0x001ff8b  G Fr!*F
+0x001ff99  G Fs!*F
+0x001ffa9   t!*F
+0x001ffb9  G Fu!*F
+0x001ffc7  G Fv!*F
+0x001ffd7   w!*F
+0x001ffe5  G Fx!*F
+0x001fff3  G Fy!*F
+0x0020006   Fz!*F
+0x0020013  G F{!*F
+0x0020541  G F!!*F
+0x002054f  G F5!*F
+0x002055d  G F:!*F
+0x00206a2   FBF
+0x00207db  G F`!C"
+0x00207eb  G Fb!@"
+0x002080b  G Ff!@"
+0x002083b  G Fp!C"
+0x002084b  G Fr!@"
+0x002086b  G Fv!@"
+0x0020c67  G-N F*!BF
+0x0020c75  G3O F+!BF
+0x0020ca7  G F*!BF
+0x0020cb3  G F+!BF
+0x0020cec   F)!
+0x0020d03   hello qicai lcd down ok 
+0x0020d2a   screen_service_Init_end
+0x0020d4b  O-L}h
+0x0020d52  -H)F
+0x0020d6e  ,I%F
+0x0020d7c  "H!F
+0x0020d94  %F(F
+0x0020e52  NOT support read pixel
+0x0020ea2  Unsupport rotate %d degress
+0x0020ede  !F*F
+0x0020ef0  @B+F
+0x0020f11  H!F*F
+0x0020f20  pwm3
+0x0020f2a  find pwm:LCD_BACKLIGHT_PWM_DEV_NAME!
+0x0020f52  find pwm:LCD_BACKLIGHT_PWM_DEV_NAME err!
+0x0020fb5  #(u F
+0x0020fbe  )} F
+0x0020feb  u@F*F
+0x0021020  @F2F
+0x002102a  +!2F
+0x0021063  0 F+F
+0x0021082   F,!
+0x00210ae  (F,!"F
+0x002110e  8F)F2F
+0x0021120  pxPE
+0x002113e  0FAF
+0x0021146  \D8F1F"F
+0x0021181  F(H "%h
+0x00211ee   H IO
+0x002122b   send msg[%d] to lcd err:%d, %d msgs.
+0x0021254  [%d] id:%d,tick:%d,drv:%x
+0x00212b9  H1F*F#F
+0x00212db   read_setting: %s
+0x00212f7   service_read_setting_from_flash
+0x0021346  zrPCH`
+0x002138b   [%s] -> [%s]
+0x00213c8   FAF
+0x00213d8   F)FJF
+0x00213f4   FAF*F3F
+0x00214b2  iF(F
+0x0021518  zsZC
+0x0021591  jIJ-
+0x00215a0  fHgIO
+0x00215e8  `HUI@
+0x002164b  c0Fd!
+0x002165e  DIEK
+0x0021676  =H1IO
+0x0021686  :I:K
+0x002169a  4H(I@
+0x00216e2  B*(F2
+0x0021743   RT_ADC_CMD_READ == cmd
+0x002175c  read_arg
+0x00217a1  $0F)F"F
+0x00217b3   sifli_adc_enabled
+0x00217da  IIINGH
+0x002180a  0F)F "
+0x0021818  0hAF@E
+0x0021830  0F:I
+0x002183a  9J9F3F
+0x00218fc  bat0
+0x002190b  P%s init failed
+0x002193f   gpadc
+0x002194a  zDGet ADC configure fail
+0x002197e  "&*6;CH
+0x0021994  )x#H
+0x0021a2b   hw_state: %x
+0x0021adf  'cal data cc_mn:%d cc_mp:%d cv_vctrl:%d prog_vlp2:%d
+0x0021b28  (H)I
+0x0021b42  (H"I
+0x0021b57  o@h(`
+0x0021bb7  `(a(F
+0x0021bd3   cfg != RT_NULL
+0x0021c02  iH8I
+0x0021c10  gH5I
+0x0021cff  H*IO
+0x0021d0f  H&IO
+0x0021df7  HwIO
+0x0021e69  c8Fd!
+0x0021e76  8FYF
+0x0021ea4  TIUK
+0x0021eb8  NHGI@
+0x0021ef2  "P|`
+0x0021f06  <I=K
+0x0021f20  4H-I@
+0x0021f36  0I2K
+0x0021fdb   value != RT_NULL
+0x0022069    "QF
+0x002209a  _F:F
+0x00220ab  FPF !
+0x00220bb   )F;F
+0x00220d7  F;hK
+0x00220e1    "1F
+0x00220fe  0F !:F
+0x002210b   )F"F #
+0x0022152  @p!F "
+0x00221b3  F(F2F
+0x00221c5  FXF !
+0x00221d5   )F3F
+0x00221f1  "8h5
+0x00221fa  )F8`
+0x0022204  46 !0F
+0x002220f    !*F
+0x002221b   !F2F #
+0x00222d9  @(Dx
+0x00222ee  8hXE
+0x0022300  xh@E
+0x002231b   pin_irq_hdr_num < MAX_PIN_INPUT_CNT
+0x0022343   item->pin == -1
+0x00223fb   pbr_pin_irq_hdr_num > 0
+0x0022414  sifli_pin_dettach_irq
+0x002243c  AN'F
+0x002246b  F7H@
+0x00224b8  iF0F
+0x0022568  pin_state >= 0
+0x0022578  sifli_pin_irq_enable
+0x0022627  @mode != PIN_MODE_OUTPUT_OD
+0x0022647   HAL_OK == status
+0x00226a8  value >= 0
+0x00226b4  sifli_pin_read
+0x002272c  )h@"
+0x0022753   sifli_putc
+0x002276d  FpGS
+0x0022950  xhP5
+0x0022a2b   timer_counter_get
+0x0022a7c  )h9KA
+0x0022ad8  )h"JA
+0x0022b01  8h``l
+0x0022b57   timer_init
+0x0022bbf   timer_start
+0x0022bcf   TIM2 start failed
+0x0022c03   timer_stop
+0x0022c16  =H=I@
+0x0022c26  ;H9IO
+0x0022d84  CF8h
+0x0022e19  ULOG_WARN: trace loss %d,%d
+0x0022e38  log_frame->log_len > 0
+0x0022e53   log_frame->log_len <= ULOG_LINE_BUF_SIZE
+0x0022ec5  O8h(
+0x0022f02  )F-h
+0x0022f33   backend->output
+0x0022f53  # c F
+0x0022f8f   cons_be
+0x0022f9c  ulog_console_backend_init
+0x0022fbb   console
+0x002301f  L h`
+0x0023028  (4$h<
+0x0023060  PHOI
+0x0023074  LHJI
+0x0023084  IHFIO
+0x0023098  0`FH
+0x00230a0  p`Y 
+0x00230b2  0h@J!
+0x00230bf  D>I0`Q
+0x00230d1  D0`%
+0x00230e8  1h]"
+0x00230fa  1h0J1M
+0x0023107  G1h/
+0x0023117  G1hZF
+0x0023123  G1h0J
+0x002312f  G1hRFCF
+0x0023137  D1``
+0x0023198  log_buf
+0x0023231  !"FO
+0x0023297   ulog lock
+0x00232a4  ulog_async
+0x00232b3   ulog
+0x00232bc  Error: ulog init failed! No memory for async output thread.
+0x002337d  @(F9FRFKF
+0x00233d7   src
+0x0023478  0F)F"FCF
+0x00234d9  !*F#F
+0x0023507   ulog_vraw
+0x0023613   update_pin_value
+0x0023657  FX($
+0x0023698  &p0F
+0x002380a  `iv!
+0x0023832  `i4!
+0x00238e2  aL4!
+0x002399f  P3HO
+0x00239e6   L H%FE
+0x00239f6  (h4!
+0x0023a1b  N%FE
+0x0023ad7   wdg set wdt timeout failed.
+0x0023b5d  KjF)F
+0x0023cb2  (x*(
+0x0023cf0  (x.(
+0x0023d26  (xl(
+0x0023d64  *xn*
+0x0023e4c  !FHF
+0x0023fd1  #!FPF
+0x002403e  !FPF
+0x002408e  9F  
+0x00240bc  AF8F
+0x00240db  pHh@
+0x00240e0  H`pG
+0x0024365   n;^
+0x0024425  Qkkbal
+0x0024533  i]Wb
+0x0024673  9a&g
+0x002467c  MGiI
+0x0024681  wn>Jj
+0x00246c3  #.zf
+0x00246d1  +o*7
+0x00259fc  FCES
+0x0025b22  [)ZW:~
+0x0025b2b  NPLd
+0x0025b31  [{BKp
+0x0025bec  q"1}$G
+0x0025c0d  LTEN'e
+0x0027acb  0^#vL 
+0x0027c79  #SHN
+0x0027cbb  sko8V
+0x0027dd8  z=z1#
+0x0027deb  Z_]LmF
+0x0027e9b  sLf'
+0x0027ef0  7SqP
+0x0027fbe  QoTe
+0x0027fe9  EEEEEEEEEEEEEEEEE
+0x0028001  EEEEEEEEEEEEEwT
+0x0028115  D0=g
+0x00281dd  li2<
+0x00281f6  UE{!
+0x0028211  ]06Y<
+0x002824a  %'+R
+0x0028255  a6mf
+0x002826c  1Jmo
+0x0028306  0ypm
+0x0028310  P6X,
+0x00284ec  }\Ui
+0x002853d  EEEE
+0x0028556  {F)~
+0x002856f  *k|@
+0x00285cf  c n/
+0x002863d  P;:ht
+0x00286a0  (rRM
+0x002870d  AlM0
+0x002879d  2ptM
+0x00287a6  `4i$
+0x00287d0  'xl@[
+0x002885a  7=s8
+0x0028864  z;2J
+0x002886b  ~_O*m
+0x00288a9  EEEEEEEE
+0x0028977  ihd]O
+0x00289f0  eC6;
+0x0028a77  mBL6
+0x0028b2f  5C~@
+0x0028cb0  32;P
+0x0028e29  _]8E\
+0x0028f4b  % |.v
+0x0028f53  . |-wU
+0x0029052  =W5/bk
+0x00290b5  %<m_
+0x00291f5  /ruL
+0x002922d  UlLel
+0x0029261  &Z<l
+0x0029280  O\FJ
+0x0029285  5lQ8
+0x0029357  3shE[
+0x00293a4  N_"7_
+0x00293cd  49#}
+0x00294a4  4l[h
+0x00294c4  ]9^i
+0x0029535  8F5}
+0x002953f  :U0}
+0x0029683  eK|@
+0x00296ca  1~28h
+0x0029829  <2Xv
+0x0029894  -@,4A
+0x00298a9  RThl
+0x00298c6  WM&J
+0x0029a28  ZBsJ7i
+0x0029a45  z2$}
+0x0029a6a  ](qg
+0x0029a87   BJY
+0x0029ab0  P*2Q
+0x0029ac0  pTU9
+0x0029ad4  R!Af
+0x0029afe  }tAH
+0x0029bc1  CBR }
+0x0029bed  {/`D
+0x0029c09  k7`:
+0x0029c36  \w20
+0x0029c3c  7`:w
+0x0029c9c  )e/,/
+0x0029cb2  {0hbqq
+0x0029d70  JZuk
+0x0029d92  7\V`
+0x0029de2  HJJJJJJJJJ
+0x0029e59  z`)%
+0x0029e9e  WUA?
+0x0029f05  G#A6(
+0x0029f46  9o,]XN
+0x0029fab  [0\7
+0x0029fd3  wk3(,N
+0x002a06d  MtS|
+0x002a09c  mxdQj
+0x002a0af  dvrk
+0x002a0b4  vym/MEk
+0x002a0ed  PGcc
+0x002a1bd  ;pwt
+0x002a1c9  :z0A
+0x002a1d0  30w=
+0x002a210  u9:a+
+0x002a233  p0d#E
+0x002a24a  a>.d
+0x002a254  '_Vxa.
+0x002a25e  u)mj
+0x002a26a  q.b!
+0x002a2ad  }wGx
+0x002a2df  _QhD`(
+0x002a2ec  WB['v~>
+0x002a3ff  n]?2
+0x002a408  $7g]
+0x002a450  axN4
+0x002a68b  `b$-
+0x002a6a7  S5f8+DF+
+0x002a74b  `hC<u
+0x002a776  ez".
+0x002a7e9  ,:7`
+0x002a84e  380i'm
+0x002a87d  /B[l
+0x002a94f  9fp~
+0x002aa7c  n%<^
+0x002aad2  INC_
+0x002aae5  ZC2B3
+0x002ab3f  '<qv
+0x002ab81  oC?l
+0x002ab99  iz<0l<i
+0x002abdb  )Ja=
+0x002ac95  =m,}.y
+0x002acb5  '6>mP
+0x002ad1c  vU&2
+0x002ad47  N"nj
+0x002ad7c  006C)
+0x002adad  g/YC
+0x002adf4  qYe+0
+0x002ae40  S@|J
+0x002ae84  TT(_G|
+0x002ae9f  im}%Ni
+0x002aeb8  n0H6
+0x002aefd  x8vObUu
+0x002af1f  7`Yy
+0x002aff6  ev$^
+0x002b010  KM$U
+0x002b040  i^QS
+0x002b0a5  M`L>
+0x002b0fb  eUc>.
+0x002b11a  )%]M
+0x002b1d5  ]vy+
+0x002b5d4  flash2
+0x002b623   01PEupay
+0x002b664  01PEupay_safety
+0x002b6a4  01PEdfu
+0x002b6e4  01PEble
+0x002b724  01PEcontact
+0x002b764  01PEhis_call_log
+0x002b7a4  01PEsolution_code
+0x002b7e4  01PEimg
+0x002b824  01PEfont
+0x002b864  01PEdfu_ram_run_state
+0x002b8a4  01PEuser_one
+0x002b8e4  01PEcode_back
+0x002b924  01PEring
+0x002b964  01PEuser_two
+0x002b9a4  01PEapp
+0x002b9e4  01PEdfu_mng_code
+0x002ba24  01PEdial_push
+0x002ba64  01PEdebug_metrics
+0x002baa4  01PEdebug_monkey
+0x002c37e  !!H#l%
+0x002c3a5  GjI<K
+0x002c437   img
+0x002c43c  NO_TAG
+0x002c443  Install
+0x002c44b  on_refr
+0x002c453  %s: the image is null! 
+0x002c46c  lvsf_img_create: epic release error =  %d 
+0x002c498  %s: epic release error =  %d 
+0x002c4b7  %s: src size error!, scr_w %d scr_h %d src_w %d src_h %d 
+0x002c4f2  %s: the image or source is null!, img %p source %p 
+0x002c527  (x + width) <= lvsf_scr_get_width() && (y + height) <= lvsf_scr_get_height()
+0x002c574  (start_x + width) <= lvsf_scr_get_width() && (start_y + height) <= lvsf_scr_get_height()
+0x002c5cd  lvsf_img_draw_area
+0x002c5e0  lvsf_img_set_src
+0x002c5f1  lvsf_img_dsc_create
+0x002c605  lvsf_img_create
+0x002c615  lvsf_screen_clean
+0x002c627  lvsf_lcd_refr
+0x002c635  lvsf_act_buf_fill_color
+0x002c65b  HAL_OK == err
+0x002c669  lvsf_img_set_pos
+0x002c67a  HAL_OK == ret
+0x002c688  0x00 != width && 0x00 != height
+0x002c6a8  dfu_app_launch
+0x002c6b7  p_app && p_app->handler
+0x002c6cf  dfu_gui_fill_msg
+0x002c6e0  dfu_gui_send_msg_to_ui
+0x002c6f7  %s: msg %p
+0x002c702  psram1
+0x002c709  sifli_charge
+0x002c718  zh_SetBrightnessA,br:%d,pulse:%d
+0x002c73c   screen_service_Init_start
+0x002c759   screen_service_ReadID 0x%x
+0x002c775  Error: db MUST has more than or equal 2 sectors, current has %u sector(s)
+0x002c7c0  Error: db total size (%u) MUST align with sector size (%u).
+0x002c7fd  Error: Partition (%s) not found.
+0x002c81f  (%s) has assert failed at %s.
+0x002c83e  You can get the latest version on https://github.com/armink/FlashDB .
+0x002c884  [FlashDB]
+0x002c891  fdb.c
+0x002c897  _fdb_init_ex
+0x002c8a4  Error: reset The KV30 %p!!!
+0x002c8c1  Error: reset The KV31 %p!!!
+0x002c8de  %s: %d (ms)
+0x002c8eb  Sector header info is incorrect. Auto format this sector (0x%08X).
+0x002c92f  Error: KV (%s) isn't initialize OK.
+0x002c954  Error: Moved the KV (%.*s) for GC failed.
+0x002c97f  Error: The KV @0x%08X length has an error.
+0x002c9ab  Found an KV (%.*s) which has changed value failed. Now will recovery it.
+0x002c9f5  Warning: Alloc an KV (%s max_size %d sec_size %d size %u) failed when new KV. Now will GC then retry.
+0x002ca5c  Warning: Moved an KV (size %u) failed when recovery. Now will GC then retry.
+0x002caaa  [%s][%s] 
+0x002cab4  (FDB_GC_EMPTY_SEC_THRESHOLD > 0 && FDB_GC_EMPTY_SEC_THRESHOLD < SECTOR_NUM)
+0x002cb00  addr % db_sec_size(db) == 0
+0x002cb1c  [FlashDB][kv]
+0x002cb2a  fdb_kvdb.c
+0x002cb35  db_lock
+0x002cb3d  db_unlock
+0x002cb47  read_sector_info
+0x002cb58  format_sector
+0x002cb66  fdb_kvdb_init
+0x002cb74  read_kv
+0x002cb7c  [FlashDB][utils]
+0x002cb8d  fdb_utils.c
+0x002cb99  status_table
+0x002cba6  _fdb_read_status
+0x002cbb7  _fdb_write_status
+0x002cbca  [31;22m[E/FAL] (%s:%d) 
+0x002cbe2  0.5.99
+0x002cbef  Initialize failed! Partition(%s) offset address(%ld) out of flash bound(<%d).
+0x002cc3d  Partition write error!  Don't found flash device(%s) of the partition(%s).
+0x002cc88  Partition read error! Don't found flash device(%s) of the partition(%s).
+0x002ccd1  Partition erase error! Don't found flash device(%s) of the partition(%s).
+0x002cd1b  fal_partition_read: addr 0x%x, size %d, len %d
+0x002cd4a  fal_partition_erase: addr 0x%x, size %d, len %d
+0x002cd7a  fal_partition_write: addr 0x%x, size %d, len %d
+0x002cdaa  fal_partition_read
+0x002cdbd  fal_partition_erase
+0x002cdd1  fal_partition_write
+0x002cde5  addr + size <= part->len
+0x002cdfe  rt_nand_read_page RES %d
+0x002ce29  Error: the flash device name (%s) is not found.
+0x002ce59  Error: the partition name (%s) is not found.
+0x002ce86  fal_mtd_nand_device_create
+0x002cea1  fal_mtd_nor_device_create
+0x002cebb  The FAL MTD NAND device (%s)  blk:%d sec:%d created successfully
+0x002cefc  rc10
+0x002cf01  DFUCTRL
+0x002cf09  dfu_offline_header_alloc
+0x002cf22  dfu_img_install %d
+0x002cf35  hcpu offset set %d
+0x002cf48  dfu_offline_install LEN %d,language=%d
+0x002cf6f  alloc failed
+0x002cf7c  fwrite
+0x002cf83  rc10_cal
+0x002cf8c  dfu_offline_install
+0x002cfa0  dfu_ctrl_reset_handler
+0x002cfb7  g_dfu_timer
+0x002cfc3  packet
+0x002cfca  dfu_ota_bootloader_ram_run_set
+0x002cfe9  rc10_evt
+0x002cff2  dfu_env
+0x002cffa  dfu_ctrl_boot_to_user_fw
+0x002d013  DFU_P
+0x002d019  dfu_packet_erase_flash Fail!
+0x002d036  DFUFLASH
+0x002d03f  uncompre len %d 
+0x002d052  Instasll r %d
+0x002d062  total len %d, uncom len %d, compress buf %x
+0x002d090  Install failed!(%d)
+0x002d0a4  ADD LAST PACKET
+0x002d0b4  is_last_small_packet %d, %d, %d
+0x002d0d4  dfu_image_install_flash_lite
+0x002d0f1  uncompress_buf
+0x002d100  dfu_img_install_flash
+0x002d116  dfu_temp
+0x002d11f  dfu_decompress
+0x002d12e  packet_len >= com_offset
+0x002d147  mw.sys
+0x002d14e  val >= 0
+0x002d157  sifli_pin_mode
+0x002d166  drv_pin_check
+0x002d174  sifli_pin_attach_irq
+0x002d189  pin_irq_hdr
+0x002d195  uart1
+0x002d19b  huart != NULL
+0x002d1bb  uart != RT_NULL
+0x002d1cb  sifli_getc
+0x002d1d6  sifli_configure
+0x002d1e6  sifli_control
+0x002d1f4  uart_isr
+0x002d1fd  sifli_dma_transmit
+0x002d210  arg != RT_NULL
+0x002d21f  timer != RT_NULL
+0x002d230  %s register failed
+0x002d243  %s init failed
+0x002d252  lp_timer_ctrl
+0x002d260  drv.hwtimer
+0x002d271  drv.pwm
+0x002d279  i2c1
+0x002d27e  rt_hw_i2c_init2
+0x002d28e  bus != RT_NULL
+0x002d29d  drv.i2c
+0x002d2a5  i2c_bus_configure
+0x002d2b7  master_xfer
+0x002d2c3  ADC input voltage too large, register value %d
+0x002d2f3  Polling ADC fail %d
+0x002d308  ADC channel must be between 0 and 7.
+0x002d32d  device != RT_NULL
+0x002d33f  drv.adc
+0x002d347  sifli_get_adc_value
+0x002d35b  sifli_adc_control
+0x002d36d  RT_EOK == r
+0x002d379  Init RTC, wake = %d
+0x002d38e  origin: f=%.4fKHz,cycle=%d avr: f=%.4fKHz cycle_ave=%d delta=%.4lf, delta_sum=%.4lf
+0x002d3e3  drv.rtc
+0x002d3eb  rtc register err code: %d
+0x002d405  rt_nor_erase_rom
+0x002d416  ExtDma_sema != NULL
+0x002d42a  drv.wdt
+0x002d432  RT_NULL != lcdc
+0x002d442  drv.lcdp
+0x002d44b  !IS_LCDC_OFF()
+0x002d45a  (new_x0 <= new_x1) && (new_y0 <= new_y1)
+0x002d483  Auto turn on display.
+0x002d499  info->draw_align > 0
+0x002d4ae  INITIALIZED
+0x002d4ba  NOT_FIND
+0x002d4c3  IDLEMODE
+0x002d4d3  TIMEOUT
+0x002d4db  lcd_timeout_error %s, %d
+0x002d4f4  drv.lcd
+0x002d4fc  drv_lcd
+0x002d504  p_drvlcd
+0x002d50d  draw_core
+0x002d517  gpu_close
+0x002d521  HAL_LCDC_STATE_BUSY != drv_lcd.hlcdc.State
+0x002d54c  api_unlock
+0x002d557  send_msg_to_lcd_task
+0x002d56c  api_lcd_control
+0x002d57c  Power on
+0x002d585  api_lcd_init
+0x002d592  set_window
+0x002d59d  dbg cnt %x, %x, %x
+0x002d5b0  LCDC STATUS=%x,TE=%x
+0x002d5c5  LCDC CANVAS TL=%x,BR=%x,SETTING=%x,IRQ=%x
+0x002d5ef  hlcdc errcode=%x, lock=%x, state=%x
+0x002d613  LCDC1_irq_en=%x, active=%x, pending=%x
+0x002d63a  %s read[%s] inoperable
+0x002d655  %s_%04x
+0x002d65d  sets%04x
+0x002d666  battery_read_final_info
+0x002d67e  To initialize device:%s failed. The error code is %d
+0x002d6c3  rt_object_get_type(&dev->parent) == RT_Object_Class_Device
+0x002d6fe  rt_device_close
+0x002d70e  rt_device_set_tx_complete
+0x002d728  rt_device_write
+0x002d738  rt_device_control
+0x002d74a  rt_device_open
+0x002d759  rt_thread_idle_excute
+0x002d796  Function[%s] shall not be used while interrupt is disabled
+0x002d7d2  Function[%s] shall not be used in Critical
+0x002d7fe  Function[%s] shall not be used before scheduler start
+0x002d835  size != 0
+0x002d83f  mb != RT_NULL
+0x002d84d  sem != RT_NULL
+0x002d85c  mq != RT_NULL
+0x002d86a  buffer != RT_NULL
+0x002d87c  event != RT_NULL
+0x002d88d  mutex != RT_NULL
+0x002d89e  value < 0x10000U
+0x002d8af  rt_mq_send
+0x002d8ba  rt_event_send
+0x002d8c8  rt_sem_take
+0x002d8d4  rt_mutex_take
+0x002d8e2  rt_object_get_type(&sem->parent.parent) == RT_Object_Class_Semaphore
+0x002d927  rt_sem_release
+0x002d936  rt_mutex_release
+0x002d947  rt_sem_create
+0x002d955  rt_mq_create
+0x002d962  rt_event_create
+0x002d972  rt_mq_delete
+0x002d97f  rt_object_get_type(&mq->parent.parent) == RT_Object_Class_MessageQueue
+0x002d9c6  rt_sem_detach
+0x002d9d4  rt_mutex_detach
+0x002d9e4  rt_sem_control
+0x002d9f3  rt_mb_send_wait
+0x002da03  rt_sem_init
+0x002da0f  rt_object_get_type(&event->parent.parent) == RT_Object_Class_Event
+0x002da52  rt_mq_recv
+0x002da5d  rt_event_recv
+0x002da6b  rt_object_get_type(&mutex->parent.parent) == RT_Object_Class_Mutex
+0x002daae  rt_object_get_type(&mb->parent.parent) == RT_Object_Class_MailBox
+0x002daf0  (NULL)
+0x002daf7  (((rt_uint32_t)rmem) & (RT_ALIGN_SIZE - 1)) == 0
+0x002db28  (rt_uint32_t)((rt_uint8_t *)mem + SIZEOF_STRUCT_MEM) % RT_ALIGN_SIZE == 0
+0x002db72  mem->magic == HEAP_MAGIC
+0x002db8b  (MEM_UNUSE == mem->used || MEM_USED == mem->used) && HEAP_MAGIC == mem->magic && HEAP_MAGIC == mem->next->magic
+0x002dbfb  rt_malloc
+0x002dc05  rmem >= (void *) heap_ptr && rmem < (void *) heap_end
+0x002dc3b  (rt_uint32_t)mem + SIZEOF_STRUCT_MEM + size <= (rt_uint32_t)heap_end
+0x002dc80  rt_free
+0x002dc88  plug_holes
+0x002dc93  rt_system_heap_init
+0x002dcbe  object != RT_NULL
+0x002dcd0  rt_object_allocate
+0x002dce3  rt_object_delete
+0x002dcf4  rt_object_init
+0x002dd03  warning: %s stack is close to the bottom of stack address.
+0x002dd3f  thread != RT_NULL
+0x002dd51  rt_object_get_type((rt_object_t)thread) == RT_Object_Class_Thread
+0x002dd93  rt_thread_suspend
+0x002dda5  rt_thread_resume
+0x002ddb6  rt_thread_delete
+0x002ddc7  rt_thread_control
+0x002ddd9  rt_thread_sleep
+0x002dde9  rt_thread_startup
+0x002ddfb  rt_thread_init
+0x002de0a  rt_thread_timeout
+0x002de1c  rt_timer_detach
+0x002de2c  rt_timer_control
+0x002de3d  rt_timer_stop
+0x002de4b  rt_object_get_type(&timer->parent) == RT_Object_Class_Timer
+0x002de87  rt_timer_start
+0x002de96  hard fault on handler
+0x002deb0  FPU active!
+0x002debe  =====================
+0x002ded5  PSP: 0x%p, MSP: 0x%p
+0x002deeb  r00: 0x%08x
+0x002def8  r01: 0x%08x
+0x002df05  r02: 0x%08x
+0x002df12  r12: 0x%08x
+0x002df1f  r03: 0x%08x
+0x002df2c   pc: 0x%08x
+0x002df39   sp: 0x%08x
+0x002df46   lr: 0x%08x
+0x002df53  psr: 0x%08x
+0x002df60  Error: ulog init failed! No memory for async rbb.
+0x002dfa5  level <= LOG_LVL_DBG
+0x002dfbd  backend
+0x002dfc9  ulog.init_ok
+0x002dfe6  ulog_formater
+0x002dff4  ulog_backend_register
+0x002e00a  format
+0x002e011  ulog_async_output
+0x002e023  ulog_voutput
+0x002e030  ulog_strcpy
+0x002e03c  rt_device_hwtimer_register
+0x002e057  i2c_bus_device_read
+0x002e06b  i2c_bus_device_write
+0x002e080  pin < RT_PIN_NONE
+0x002e092  pin != RT_NULL
+0x002e0a1  _hw_pin.ops != RT_NULL
+0x002e0b8  add_pin_mode
+0x002e0c9  serial->serial_rx != NULL
+0x002e0e3  rx_dma != RT_NULL
+0x002e0f5  tx_dma != RT_NULL
+0x002e107  rx_fifo != RT_NULL
+0x002e11a  serial->ops->dma_transmit != RT_NULL
+0x002e13f  rt_serial_close
+0x002e14f  rt_serial_open
+0x002e15e  rt_hw_serial_isr
+0x002e16f  rt_dma_recv_update_get_index
+0x002e18c  _serial_dma_rx
+0x002e19b  completion != RT_NULL
+0x002e1b1  rt_completion_wait
+0x002e1c4  queue != RT_NULL
+0x002e1d5  rt_data_queue_push
+0x002e1e8  rt_data_queue_pop
+0x002e1fe  rt_rbb_blk_alloc
+0x002e20f  rt_rbb_blk_free
+0x002e21f  block
+0x002e225  rt_rbb_blk_put
+0x002e234  Actual Para: cur=%d, ave=%d, cur_backup %d, alpha %d, tmp(*10)=%d
+0x002e278  LPCycles: cur=%d delta=%d,tmp=%d
+0x002e30f   screen_service

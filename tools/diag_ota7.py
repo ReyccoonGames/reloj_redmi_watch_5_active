@@ -1,0 +1,96 @@
+"""diag_ota7.py - sube prefijo OTA real y PIDE LOS LOGS INMEDIATAMENTE (en los ~4 s
+antes de que el reloj corte el enlace) para cazar los OTA_TAG previos al reinicio.
+"""
+import asyncio, hashlib, sys, time
+sys.path.insert(0, r"C:\lchz")
+from watch_lib import WatchClient, pb_varint, pb_bytes, parse_fields, aes_ctr, CH_DATA
+from miwear_proto import cmd_prepare_ota, cmd_upload_request, seccion_mass, partes_mass
+
+OTA = r"C:\lchz\firmware\upd_lchz.watch.n65agl.2.2.111.bin"
+PREFIJO = 4096
+VERSION = "2.2.111"
+
+
+def cmd_pedir_logs():
+    return pb_varint(1, 2) + pb_varint(2, 80) + pb_bytes(4, pb_bytes(50, pb_varint(1, 1)))
+
+
+def texto_log(raw):
+    i = raw.find(b"\r\n")
+    return raw[i + 2:].replace(b"\x00", b"").decode("utf-8", "replace") if i >= 0 else ""
+
+
+def imprime(t, etiqueta):
+    print(f"--- {etiqueta} ---")
+    for ln in t.splitlines():
+        if ln.strip():
+            print("   ", ln[:220])
+
+
+async def recoger_logs(w, segundos):
+    buf = bytearray()
+    t0 = time.monotonic()
+    while time.monotonic() - t0 < segundos:
+        try:
+            ptype, seq, payload = await asyncio.wait_for(w.queue.get(), 0.25)
+        except asyncio.TimeoutError:
+            continue
+        except Exception:
+            break
+        if ptype == 1 or len(payload) < 3:
+            continue
+        if payload[0] == 2 and payload[1] == 2:
+            buf += aes_ctr(w.decryption_key, payload[2:], True)
+        elif payload[0] == 2 and payload[1] == 1:
+            buf += payload[2:]
+    return texto_log(bytes(buf))
+
+
+async def main():
+    datos = open(OTA, "rb").read()
+    md5_total = hashlib.md5(datos).hexdigest()
+    pref = datos[:PREFIJO]
+    md5_pref = hashlib.md5(pref).digest()
+    try:
+        async with WatchClient() as w:
+            print("autenticado", time.strftime("%H:%M:%S"))
+            await w.send_command(cmd_prepare_ota(VERSION, md5_total, True))
+            await asyncio.sleep(0.3)
+            await w.send_command(cmd_upload_request(32, md5_pref, len(pref)))
+            chunk = 4096
+            t0 = time.monotonic()
+            while time.monotonic() - t0 < 3:
+                try:
+                    ptype, seq, payload = await asyncio.wait_for(w.queue.get(), 0.4)
+                except asyncio.TimeoutError:
+                    continue
+                if ptype == 1:
+                    continue
+                if len(payload) >= 2 and payload[1] == 2:
+                    try:
+                        cmd = parse_fields(aes_ctr(w.decryption_key, payload[2:], True))
+                    except Exception:
+                        continue
+                    if cmd.get(1) == 22:
+                        du = parse_fields(cmd.get(24, b""))
+                        ack = parse_fields(du.get(2, b""))
+                        chunk = ack.get(5, 4096)
+                        print("  ack:", ack.get(2), chunk)
+                        break
+            partes = partes_mass(seccion_mass(32, pref, md5_pref), chunk)
+            for i, cuerpo in enumerate(partes):
+                await w.send_command(cuerpo, encrypted=False, channel=CH_DATA)
+                print(f"  parte {i+1}/{len(partes)} enviada {time.strftime('%H:%M:%S')}")
+            # ==== INMEDIATAMENTE pedir logs ====
+            t_pedir = time.monotonic()
+            await w.send_command(cmd_pedir_logs())
+            print("  logs pedidos a +%.2fs" % (time.monotonic() - t_pedir))
+            t = await recoger_logs(w, 4.0)
+            imprime(t, "LOGS EN CALIENTE")
+            open(r"C:\lchz\logs_ota7_caliente.txt", "w", encoding="utf-8").write(t)
+    except Exception as e:
+        print("  excepcion:", type(e).__name__, str(e)[:90], time.strftime("%H:%M:%S"))
+    print("fin")
+
+
+asyncio.run(main())

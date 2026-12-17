@@ -1,0 +1,19 @@
+# secretos y datos personales (NUNCA subir)
+token.txt
+sn.txt
+.env
+*.pem
+*.key
+*.p12
+*.log
+logs_*.txt
+logs_*.bin
+bugreport*.zip
+pantalla_cel.png
+CONVERSACION_COMPLETA.txt
+CONTEXTO_PARA_CHAT_NUEVO*.txt
+mifitness_logs/
+__pycache__/
+*.pyc
+# capturas BLE
+bt_capture*.log
