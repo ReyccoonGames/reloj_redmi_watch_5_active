@@ -1,8 +1,11 @@
-# Redmi Watch 5 Active (lchz.watch.n65agl / SiFli SF32LB551) — investigación y herramientas
+# Redmi Watch 5 Active — investigación y herramientas
 
 Documentación y utilidades de ingeniería inversa **software-only** (sin abrir el reloj, sin
-soldar, sin JTAG/SWD) sobre el **Redmi Watch 5 Active** (M2351W1, `lchz.watch.n65agl`,
-SiFli SF32LB551, Cortex-M33, RT-Thread, LVGL, SIBLES, FlashDB).
+soldar, sin JTAG/SWD) sobre el **Redmi Watch 5 Active** (modelo M2351W1).
+
+Datos internos del modelo, por si sirven de referencia: su nombre clave es
+`lchz.watch.n65agl` y usa el SoC SiFli SF32LB551 (Cortex-M33, RT-Thread, LVGL, SIBLES,
+FlashDB).
 
 > ⚠️ **AVISO IMPORTANTE — LEER ANTES DE USAR CUALQUIER COSA**
 > Este repositorio documenta experimentos reales. **El reloj con el que se investigó quedó
